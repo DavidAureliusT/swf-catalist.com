@@ -13,8 +13,14 @@ export default {
     theme: {
         extend: {
             fontFamily: {
-                sans: ['Figtree', ...defaultTheme.fontFamily.sans],
-            },
+                'sans': ['"Montserrat"', '"Bebas Neue"', ...defaultTheme.fontFamily.sans],
+                'display': ['"Bebas Neue"'],
+              },
+              colors: {
+                'white': '#FAFAFA',
+                'black': '#050505',
+                'red': '#EC1C24',
+              },
         },
     },
 
