@@ -19,6 +19,7 @@ export default {
               colors: {
                 'white': '#FAFAFA',
                 'black': '#050505',
+                'body': '#3d3d3d',
                 'red': '#EC1C24',
               },
         },

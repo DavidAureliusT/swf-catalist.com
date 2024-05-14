@@ -1,6 +1,7 @@
 <script setup>
   import TopBar from '@/Partials/TopBar.vue';
   import HeroSection from '@/Partials/HeroSection.vue';
+  import AboutSection from '@/Partials/AboutSection.vue';
 
   import { Head } from '@inertiajs/vue3';
   import { ref } from 'vue';
@@ -30,7 +31,6 @@
 <template>
   <Head title="High Class Security Protection" />
   <TopBar />
-
   <HeroSection /> 
-  
+  <AboutSection />
 </template>

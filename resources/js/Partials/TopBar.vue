@@ -1,5 +1,8 @@
 <template>
-  <header class="fixed top-0 inset-x-0 z-30 h-28">
+  <header :class="{
+    'absolute top-0 inset-x-0 z-30' :!_showCollapsableMenuOverlay,
+    'fixed top-0 inset-x-0 z-30' :_showCollapsableMenuOverlay
+  }" class=" h-28" >
     <div class="relative container flex items-center justify-between h-full">
       <div id="leading" class="flex-initial">
         <div class="flex items-center">
@@ -40,7 +43,7 @@
     <div id="collapsableMenuOverlay" 
       :class="{
         'translate-x-[100%]' : !_showCollapsableMenuOverlay,
-        'bg-black absolute top-0 h-svh w-full transition-all ' : true,
+        'bg-black fixed top-0 h-svh w-full transition-all ' : true,
       }">
       <div class="h-28"></div>
       <nav class="flex flex-col gap-5 text-center text-white p-8">
