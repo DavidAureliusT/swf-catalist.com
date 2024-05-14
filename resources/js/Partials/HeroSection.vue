@@ -6,7 +6,7 @@
         <div class="container flex flex-col h-full">
             <div class="h-full flex items-end">
                 <div class="flex-1 lg:flex-none lg:w-[40vw]">
-                    <h1 class="text-white font-display text-7xl lg:text-9xl">High Class Security Protection</h1>
+                    <h1 class="text-white font-display text-7xl lg:text-[11rem]">High Class Security Protection</h1>
                     <button class="primary_button mt-4">Look Inside</button>
                 </div>
             </div>

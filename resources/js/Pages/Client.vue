@@ -3,6 +3,7 @@
   import HeroSection from '@/Partials/HeroSection.vue';
   import AboutSection from '@/Partials/AboutSection.vue';
   import WarrantySection from '@/Partials/WarrantySection.vue';
+  import GalerySection from '@/Partials/GalerySection.vue';
 
   import { Head } from '@inertiajs/vue3';
   import { ref } from 'vue';
@@ -34,5 +35,7 @@
   <TopBar />
   <HeroSection /> 
   <AboutSection />
+  <!-- Inside Section -->
   <WarrantySection />
+  <GalerySection />
 </template>
