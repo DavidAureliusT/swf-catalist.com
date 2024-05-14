@@ -27,7 +27,7 @@
       </div>
       <div id="trailing" class="flex-initial">
         <div class="hidden lg:contents">
-          <a href="#" 
+          <a href="#WarrantySection" 
             class="uppercase pl-8 tracking-widest transition-all text-white hover:text-opacity-80">
             E-Warranty
           </a>
@@ -51,7 +51,7 @@
         <a href="https://wa.me/6282298986916?text=Hi%20Scuto%20Windows%20Film,%20Saya%20Ingin%20Bertanya%20Untuk%20Pemasangan%20Pada%20Gedung" target="_blank" @click="toggleCollapsableMenuOverlay()" class="uppercase tracking-widest transition-all text-white hover:text-opacity-80">Building</a>
         <a href="https://wa.me/6282298986916?text=Hi%20Scuto%20Windows%20Film,%20Saya%20Ingin%20Bertanya%20Untuk%20Pemasangan%20Pada%20Rumah" target="_blank" @click="toggleCollapsableMenuOverlay()" class="uppercase tracking-widest transition-all text-white hover:text-opacity-80">House</a>
         <hr class="border-white/10" >
-        <a @click="toggleCollapsableMenuOverlay()" class="uppercase tracking-widest transition-all text-white hover:text-opacity-80">E-Warranty</a>
+        <a @click="toggleCollapsableMenuOverlay()" href="#WarrantySection" class="uppercase tracking-widest transition-all text-white hover:text-opacity-80">E-Warranty</a>
       </nav>
     </div>
   </header>

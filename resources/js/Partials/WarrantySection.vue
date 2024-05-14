@@ -1,0 +1,26 @@
+<template>
+    <section id="WarrantySection" >
+        <div class="relative container py-32 lg:px-28">
+            <h2 class="font-display text-black text-center text-7xl">5 Years Warranty</h2>
+            <p class="text-xl text-body text-center leading-relaxed">e-warranty officially issued by PT. SCUTO INDONESIA is valid for 5 years. Check the validity here.</p>
+            <div class="max-w-xl mx-auto mt-8">
+                <div class="hidden lg:flex place-items-center gap-2">
+                    <div class="flex-none w-96">
+                        <input type="text" class="w-full rounded-md py-4 text-black text-sm border-2 border-black focus:border focus:border-black focus:ring-2 focus:outline-none focus:ring-black transition-all" placeholder="EX: 0000-0000-0000-0000" />
+                    </div>
+                    <div class="flex-1">
+                        <button class="w-full border-2 border-black rounded-md py-4 uppercase text-black hover:text-white hover:bg-black text-sm transition-all">Check</button>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-3 lg:hidden">
+                    <div class="flex-1">
+                        <input type="text" class="w-full rounded-md py-4 text-black text-sm border-2 border-black focus:border focus:border-black focus:ring-2 focus:outline-none focus:ring-black transition-all" placeholder="EX: 0000-0000-0000-0000" />
+                    </div>
+                    <div class="flex-1">
+                        <button class="w-full border-2 border-black rounded-md py-4 uppercase text-black hover:text-white hover:bg-black text-sm transition-all">Check</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
