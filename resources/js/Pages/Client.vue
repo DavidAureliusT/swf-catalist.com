@@ -29,7 +29,7 @@
 
 <template>
   <Head title="High Class Security Protection" />
-  <!-- <TopBar /> -->
+  <TopBar />
 
   <HeroSection /> 
   
