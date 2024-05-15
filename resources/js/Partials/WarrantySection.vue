@@ -1,6 +1,6 @@
 <template>
     <section id="WarrantySection" >
-        <div class="relative container py-32 lg:px-28">
+        <div class="relative container pt-28 pb-32 lg:px-28">
             <h2 class="font-display text-black text-center text-7xl">5 Years Warranty</h2>
             <p class="text-xl text-body text-center leading-relaxed">e-warranty officially issued by PT. SCUTO INDONESIA is valid for 5 years. Check the validity here.</p>
             <div class="max-w-xl mx-auto mt-8">

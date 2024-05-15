@@ -1,6 +1,6 @@
 <template>
     <section id="GalerySection" >
-        <div class="relative container py-32 lg:px-28">
+        <div class="relative container pt-28 pb-32">
             <h2 class="font-display text-black text-center text-7xl">Galery</h2>
             <div class="flex flex-wrap gap-4 mt-4">
                 <div class="h-80 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/2.jpg');"></div>

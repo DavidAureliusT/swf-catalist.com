@@ -4,6 +4,7 @@
   import AboutSection from '@/Partials/AboutSection.vue';
   import WarrantySection from '@/Partials/WarrantySection.vue';
   import GalerySection from '@/Partials/GalerySection.vue';
+  import FAQSection from '@/Partials/FAQSection.vue';
 
   import { Head } from '@inertiajs/vue3';
   import { ref } from 'vue';
@@ -38,4 +39,5 @@
   <!-- Inside Section -->
   <WarrantySection />
   <GalerySection />
+  <FAQSection />
 </template>
