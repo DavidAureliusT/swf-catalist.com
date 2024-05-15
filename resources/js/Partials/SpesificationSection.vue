@@ -2,16 +2,17 @@
     <section id="SpesificationSection">
 
         <!-- Select Type -->
+        <!-- <div class="h-24"></div> -->
         <div class="relative container py-4 lg:px-64">
             <div class="flex">
                 <div @click="_activeType = 'Savvy Black'" :class="{
                     'bg-white' : _activeType != 'Savvy Black',
                     'bg-gray-900 text-white' : _activeType == 'Savvy Black'
-                }" class="flex-1 py-3 uppercase font-bold text-3xl text-center rounded-l-full transition-all">Savvy Black</div>
+                }" class="flex-1 py-3 uppercase font-bold text-2xl text-center rounded-l-full transition-all">Savvy Black</div>
                 <div @click="_activeType = 'Signature Black'" :class="{
                     'bg-white' : _activeType != 'Signature Black',
                     'bg-yellow-300' : _activeType == 'Signature Black'
-                }" class="flex-1 py-3 uppercase font-bold text-3xl text-center rounded-r-full transition-all">Signature Black</div>
+                }" class="flex-1 py-3 uppercase font-bold text-2xl text-center rounded-r-full transition-all">Signature Black</div>
             </div>
         </div>
 
@@ -76,6 +77,11 @@
             </div>
         </div>
 
+        <!-- small -->
+        <!-- <div class="container">
+            <p class="text-lg text-body text-center">{{ _isScrolled }} - {{ _scrollValue }}</p>
+        </div> -->
+
         <!-- Preview -->
         <div class="relative lg:h-[55vh] overflow-hidden">
             <div class="container h-full">
@@ -87,10 +93,15 @@
                     <p>Comparation</p>
                 </button>
             </div>
-            <div>
-                <img src="../../images/tesla.png" class="absolute top-0 -right-56"></img>
+            <div class="absolute inset-0">
+                <!-- <p class="text-center font-display text-9xl absolute inset-0 grid place-items-center">{{ _isScrolled }} - {{ _scrollValue }}</p> -->
+                <img src="../../images/tesla.png" class="absolute top-0 -right-56 transition-all duration-1000 ease-out" :class="{ '-right-[100%]' : !_isScrolled }"></img>
             </div>
         </div>
+
+        
+
+
     </section>
 </template>
 
@@ -112,7 +123,21 @@ const SAVVY_BLACK_SPEC_TABLE = {
     80 : { vlt: 10, uvr: 100, irr: 99, tser: 65 },
   };
 
-  const _savvyBlackDarknessLevel = ref(20);
-  const _signatureBlackDarknessLevel = ref(20);
-  const _showComparation = ref(false);
+const _savvyBlackDarknessLevel = ref(20);
+const _signatureBlackDarknessLevel = ref(20);
+const _showComparation = ref(false);
+const _isScrolled = ref(false);
+const _scrollValue = ref(0);
+
+window.onscroll = function() {myFunction()};
+
+function myFunction() {
+    if (document.documentElement.scrollTop > 1300) {
+        _isScrolled.value = true;
+    } else {
+        _isScrolled.value = false;
+    }
+    _scrollValue.value = document.documentElement.scrollTop;
+}
+
 </script>
