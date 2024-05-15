@@ -6,12 +6,12 @@
         <div class="relative container py-4 lg:px-64">
             <div class="flex">
                 <div @click="_activeType = 'Savvy Black'" :class="{
-                    'bg-white' : _activeType != 'Savvy Black',
-                    'bg-gray-900 text-white' : _activeType == 'Savvy Black'
+                    'bg-white hover:shadow-inner border' : _activeType != 'Savvy Black',
+                    'bg-gray-900 shadow-inner text-white' : _activeType == 'Savvy Black'
                 }" class="flex-1 py-3 uppercase font-bold text-2xl text-center rounded-l-full transition-all">Savvy Black</div>
                 <div @click="_activeType = 'Signature Black'" :class="{
-                    'bg-white' : _activeType != 'Signature Black',
-                    'bg-yellow-300' : _activeType == 'Signature Black'
+                    'bg-white hover:shadow-inner border' : _activeType != 'Signature Black',
+                    'bg-yellow-300 shadow-inner' : _activeType == 'Signature Black'
                 }" class="flex-1 py-3 uppercase font-bold text-2xl text-center rounded-r-full transition-all">Signature Black</div>
             </div>
         </div>
@@ -93,19 +93,14 @@
                     <p>Comparation</p>
                 </button>
             </div>
-            <div class="absolute inset-0">
-                <!-- <p class="text-center font-display text-9xl absolute inset-0 grid place-items-center">{{ _isScrolled }} - {{ _scrollValue }}</p> -->
-                <img src="../../images/tesla.png" class="absolute top-0 -right-56 transition-all duration-1000 ease-out" :class="{ '-right-[100%]' : !_isScrolled }"></img>
-            </div>
+            <CarReflectUVLightPreview v-if="_isScrolled" />
         </div>
-
-        
-
-
     </section>
 </template>
 
 <script setup>
+import CarReflectUVLightPreview from '@/Components/CarReflectUVLightPreview.vue';
+
 import { ref } from 'vue';
 
 const _activeType = ref('Signature Black')
@@ -132,10 +127,10 @@ const _scrollValue = ref(0);
 window.onscroll = function() {myFunction()};
 
 function myFunction() {
-    if (document.documentElement.scrollTop > 1300) {
+    if (document.documentElement.scrollTop > 1200) {
         _isScrolled.value = true;
     } else {
-        _isScrolled.value = false;
+        // _isScrolled.value = false;
     }
     _scrollValue.value = document.documentElement.scrollTop;
 }

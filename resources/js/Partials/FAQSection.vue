@@ -1,5 +1,5 @@
 <script setup>
-import CollapsableFAQ from './CollapsableFAQ.vue';
+import CollapsableFAQ from '../Components/CollapsableFAQ.vue';
 </script>
 
 <template>
