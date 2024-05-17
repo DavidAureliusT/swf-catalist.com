@@ -1,5 +1,4 @@
 <script setup>
-import TopBar from '@/Partials/TopBar.vue';
 import HeroSection from '@/Partials/HeroSection.vue';
 import AboutSection from '@/Partials/AboutSection.vue';
 import SpecificationSection from '@/Partials/SpecificationSection.vue';
@@ -12,12 +11,13 @@ import Footer from '@/Partials/Footer.vue';
 </script>
 
 <template>
-<TopBar />
-<HeroSection /> 
-<AboutSection />
-<SpecificationSection />
-<WarrantySection />
-<GalerySection />
-<FAQSection />
-<Footer />
+    <div id="ClientScreen" class="h-svh overflow-y-scroll no-scrollbar">
+        <HeroSection />
+        <AboutSection />
+        <SpecificationSection />
+        <WarrantySection />
+        <GalerySection />
+        <FAQSection />
+        <Footer />
+    </div>
 </template>

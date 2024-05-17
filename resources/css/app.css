@@ -2,6 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar{
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
 @layer components {
   .container {
     @apply mx-auto max-w-xs md:max-w-3xl lg:max-w-7xl
@@ -17,6 +27,7 @@
 }
 
 @layer base {
+  
   @font-face {
     font-family: 'Montserrat';
     src: url('../fonts/Montserrat-Medium.woff') format('woff');

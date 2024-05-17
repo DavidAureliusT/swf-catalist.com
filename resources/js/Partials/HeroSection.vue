@@ -1,5 +1,6 @@
 <template>
     <section class="bg-[#1E1E1E]/50 relative h-svh" id="HeroSection">
+        <TopBar />
         <div class="h-full w-full absolute inset-0 -z-20 bg-black"></div>
         <video :src="`/videos/${MEDIUM[_mediumId]}-video.mp4`" class="h-full w-full object-cover absolute inset-0 -z-10 transition-all "
         style="filter: brightness(.50) grayscale(100%);" autoplay muted loop></video>
@@ -18,6 +19,7 @@
 </template>
 
 <script setup>
+    import TopBar from '@/Partials/TopBar.vue';
     import { ref, onMounted } from 'vue';
 
     const TIME_INTERVAL = 6;
