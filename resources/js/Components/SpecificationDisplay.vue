@@ -3,9 +3,9 @@
         <div class="flex-1">
             <h1 class="font-display text-7xl lg:text-[11rem] text-center">{{ vlt[_selectedLevel] }}%</h1>
             <p class="text-xl text-center leading-relaxed">Visible Light Transmission</p>
-            <div class="flex mt-3 gap-6 mx-4">
+            <div class="flex mt-3 gap-12 mx-4">
                 <div class="flex-1 grid place-items-center" v-for="(level, index) in Object.entries(vlt)" :key="index">
-                    <button class="w-full text-xl aspect-square rounded-full grid place-items-center hover:bg-black hover:text-white hover:border-transparent transition-all" 
+                    <button class="w-full text-2xl aspect-square rounded-full grid place-items-center hover:bg-black hover:text-white hover:border-transparent transition-all" 
                     @click="_selectedLevel = level[0]" 
                     :class="{
                         'bg-white text-black': _selectedLevel != level[0],
@@ -39,7 +39,7 @@ const props = defineProps({
     tser: Number,
 })
 
-const _selectedLevel = ref(20);
+const _selectedLevel = ref(40);
 
 onMounted(() => {
     displayPositionClasses.value = '-bottom-[100%]'
