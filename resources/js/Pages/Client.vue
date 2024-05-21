@@ -6,13 +6,9 @@ import WarrantySection from '@/Partials/WarrantySection.vue';
 import GalerySection from '@/Partials/GalerySection.vue';
 import FAQSection from '@/Partials/FAQSection.vue';
 import Footer from '@/Partials/Footer.vue';
-
-
 </script>
 
 <template>
-    <!-- <div id="ClientScreen" class="h-svh overflow-y-scroll no-scrollbar">
-    </div> -->
     <HeroSection />
     <AboutSection />
     <SpecificationSection />

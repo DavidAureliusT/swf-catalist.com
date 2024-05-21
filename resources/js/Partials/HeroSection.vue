@@ -1,13 +1,17 @@
 <template>
-    <section class="bg-[#1E1E1E]/50 relative h-svh" id="HeroSection">
+    <section class="bg-[#1E1E1E]/30 relative h-svh" id="HeroSection">
         <TopBar />
-        <div class="h-full w-full absolute inset-0 -z-20 bg-black"></div>
-        <video :src="`/videos/${MEDIUM[_mediumId]}-video.mp4`" class="h-full w-full object-cover absolute inset-0 -z-10 transition-all "
-        style="filter: brightness(.50) grayscale(100%);" autoplay muted loop></video>
+        <!-- <div class="h-full w-full absolute inset-0 -z-20 bg-black"></div> -->
+        <video 
+            :src="`/videos/${MEDIUM[_mediumId]}-video.mp4`" 
+            class="h-full w-full object-cover absolute inset-0 -z-10 transition-all "
+            style="filter: brightness(.50) grayscale(100%);" 
+            autoplay muted loop></video>
+        
         <div class="container flex flex-col h-full">
             <div class="h-full flex items-end">
                 <div class="flex-1 lg:flex-none lg:w-[40vw]">
-                    <h1 class="text-white font-display text-7xl lg:text-[11rem]">High Class Security Protection</h1>
+                    <h1 class="text-white font-display leading-none text-[10rem] lg:text-[13rem]">High Class Security Protection</h1>
                     <button class="primary_button mt-4">Look Inside</button>
                 </div>
             </div>
