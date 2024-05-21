@@ -11,13 +11,13 @@ import Footer from '@/Partials/Footer.vue';
 </script>
 
 <template>
-    <div id="ClientScreen" class="h-svh overflow-y-scroll no-scrollbar">
-        <HeroSection />
-        <AboutSection />
-        <SpecificationSection />
-        <WarrantySection />
-        <GalerySection />
-        <FAQSection />
-        <Footer />
-    </div>
+    <!-- <div id="ClientScreen" class="h-svh overflow-y-scroll no-scrollbar">
+    </div> -->
+    <HeroSection />
+    <AboutSection />
+    <SpecificationSection />
+    <WarrantySection />
+    <GalerySection />
+    <FAQSection />
+    <Footer />
 </template>
