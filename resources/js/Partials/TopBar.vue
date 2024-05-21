@@ -12,7 +12,7 @@
           <div class="hidden lg:contents">
             <a href="https://wa.me/6282298986916?text=Hi%20Scuto%20Windows%20Film,%20Saya%20Ingin%20Bertanya%20Untuk%20Pemasangan%20Pada%20Mobil" 
               target="_blank" class="uppercase pl-8 tracking-widest transition-all text-white hover:text-opacity-80">
-              Vehicles
+              Automotive
             </a>
             <a href="https://wa.me/6282298986916?text=Hi%20Scuto%20Windows%20Film,%20Saya%20Ingin%20Bertanya%20Untuk%20Pemasangan%20Pada%20Gedung" 
               target="_blank" class="uppercase pl-8 tracking-widest transition-all text-white hover:text-opacity-80">

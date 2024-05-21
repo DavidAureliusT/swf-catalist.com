@@ -1,7 +1,7 @@
 <template>
     <section id="aboutSWFSection" >
         <div class="relative container pt-28 pb-32 lg:px-28">
-            <p class="text-xl text-body text-center leading-relaxed">Scuto Windows Film was developed and special designed for tropical country like Indonesia in 2019. Our products protect UV & Heat of rays more effective compare to other brand. Scuto Windows Film are based on high class security protection (USA Advance Technology) which looks dark outside but bright form inside.</p>
+            <p class="text-xl text-body text-center leading-relaxed">Scuto Windows Film was developed and special designed for tropical country like Indonesia in 2019. Our products protect UV & Heat of rays more effective compare to other brand. Scuto Windows Film are based on high class safety protection (USA Advance Technology) which looks dark outside but bright form inside.</p>
         </div>
     </section>
 </template>
