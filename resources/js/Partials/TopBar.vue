@@ -3,7 +3,7 @@
     'absolute top-0 inset-x-0 z-30' :!_showCollapsableMenuOverlay,
     'fixed top-0 inset-x-0 z-30' :_showCollapsableMenuOverlay
   }" class=" h-28" >
-    <div class="relative container flex items-center justify-between h-full border-b border-white/30">
+    <div class="relative container flex items-center justify-between h-full">
       <div id="leading" class="flex-initial">
         <div class="flex items-center">
           <a href="#" class="z-20 pr-10" >
