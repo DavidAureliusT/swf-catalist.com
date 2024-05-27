@@ -10,10 +10,10 @@ import Footer from '@/Partials/Footer.vue';
 
 <template>
     <HeroSection />
-    <AboutSection />
-    <SpecificationSection />
-    <WarrantySection />
-    <GalerySection />
-    <FAQSection />
-    <Footer />
+    <!-- <AboutSection /> -->
+    <!-- <SpecificationSection /> -->
+    <!-- <WarrantySection /> -->
+    <!-- <GalerySection /> -->
+    <!-- <FAQSection /> -->
+    <!-- <Footer /> -->
 </template>

@@ -1,7 +1,6 @@
 <template>
     <section class="bg-[#1E1E1E]/30 relative h-svh" id="HeroSection">
         <TopBar />
-        <!-- <div class="h-full w-full absolute inset-0 -z-20 bg-black"></div> -->
         <video 
             :src="`/videos/${MEDIUM[_mediumId]}-video.mp4`" 
             class="h-full w-full object-cover absolute inset-0 -z-10 transition-all "
@@ -11,8 +10,10 @@
         <div class="container flex flex-col h-full">
             <div class="h-full flex items-end">
                 <div class="flex-1 lg:flex-none lg:w-[40vw]">
-                    <h1 class="text-white font-display leading-none text-[10rem] lg:text-[11rem]">High Class Safety Protection</h1>
-                    <a href="#SpecificationSection" class="primary_button mt-4">Look Inside</a>
+                    <h1 class="text-white font-display leading-none text-[5rem] lg:text-[11rem]">High Class Safety Protection</h1>
+                    <div class="mt-4">
+                        <a href="#SpecificationSection" class="primary_button">Look Inside</a>
+                    </div>
                 </div>
             </div>
             <div class="flex justify-center items-center h-32">

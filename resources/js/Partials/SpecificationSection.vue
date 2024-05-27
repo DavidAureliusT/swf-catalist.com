@@ -84,13 +84,13 @@ function scrollFunction() {
             <div class="container flex gap-4 mt-12">
                 <div class="flex-1">
                     <div class="py-4 mb-4 flex">
-                        <div class="py-3 bg-gray-900 text-white w-fit px-10 shadow-inner uppercase font-bold text-center rounded-md transition-all">Savvy Black</div>
+                        <div class="py-3 bg-gray-900 text-white border border-white w-fit px-10 shadow-inner uppercase font-bold text-center rounded-md transition-all">Savvy Black</div>
                     </div>
                     <div style="background-image: url('images/road.jpg');" class="bg-cover w-full aspect-[8/7] rounded-lg relative"></div>
                     
                     <div class="grid grid-cols-4 mt-8">
                         <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">000%</p>
+                            <p class="font-display leading-none text-white text-[4rem] text-center">30%</p>
                             <p class="text-[0.6rem] text-white text-center">Visible Light Transmission</p>
                             <div class="flex gap-6 mt-4">
                                 <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">40</div>
@@ -99,15 +99,15 @@ function scrollFunction() {
                             </div>
                         </div>
                         <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">000%</p>
+                            <p class="font-display leading-none text-white text-[4rem] text-center">100%</p>
                             <p class="text-[0.6rem] text-white text-center">UV Rejection</p>
                         </div>
                         <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">000%</p>
+                            <p class="font-display leading-none text-white text-[4rem] text-center">90%</p>
                             <p class="text-[0.6rem] text-white text-center">IR Rejection</p>
                         </div>
                         <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">000%</p>
+                            <p class="font-display leading-none text-white text-[4rem] text-center">58%</p>
                             <p class="text-[0.6rem] text-white text-center">Total Solar Energy Rejection</p>
                         </div>
                     </div>
@@ -118,6 +118,29 @@ function scrollFunction() {
                         <div class="py-3 bg-yellow-300 w-fit px-10 shadow-inner uppercase font-bold text-center rounded-md transition-all">Signature Black</div>
                     </div>
                     <div style="background-image: url('images/road.jpg');" class="bg-cover w-full aspect-[8/7] rounded-lg"></div>
+                    <div class="grid grid-cols-4 mt-8">
+                        <div class="col-span-1">
+                            <p class="font-display leading-none text-white text-[4rem] text-center">35%</p>
+                            <p class="text-[0.6rem] text-white text-center">Visible Light Transmission</p>
+                            <div class="flex gap-6 mt-4">
+                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">40</div>
+                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">60</div>
+                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">80</div>
+                            </div>
+                        </div>
+                        <div class="col-span-1">
+                            <p class="font-display leading-none text-white text-[4rem] text-center">100%</p>
+                            <p class="text-[0.6rem] text-white text-center">UV Rejection</p>
+                        </div>
+                        <div class="col-span-1">
+                            <p class="font-display leading-none text-white text-[4rem] text-center">99%</p>
+                            <p class="text-[0.6rem] text-white text-center">IR Rejection</p>
+                        </div>
+                        <div class="col-span-1">
+                            <p class="font-display leading-none text-white text-[4rem] text-center">65%</p>
+                            <p class="text-[0.6rem] text-white text-center">Total Solar Energy Rejection</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
