@@ -1,10 +1,12 @@
 <template>
-    <div class="flex justify-between" @click="_show = !_show">
-        <p class="text-lg uppercase">{{ props.question }}</p>
-        <button class="text-white text-2xl uppercase">{{ _show ? '-' : '+' }}</button>
-    </div>
-    <div class="py-1" :class="{'hidden' : !_show }"  >
-        <p class="text-sm text-white">{{ props.answer }}</p>
+    <div @click="_show = !_show" class="border-b-2 py-10 cursor-pointer">
+        <div class="flex justify-between items-start">
+            <p class="text-lg font-bold uppercase">{{ props.question }}</p>
+            <button class="text-2xl uppercase">{{ _show ? '-' : '+' }}</button>
+        </div>
+        <div class="py-1" :class="{'hidden' : !_show }"  >
+            <p>{{ props.answer }}</p>
+        </div>
     </div>
 </template>
 
