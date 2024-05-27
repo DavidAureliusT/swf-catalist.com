@@ -15,5 +15,5 @@ import Footer from '@/Partials/Footer.vue';
     <WarrantySection />
     <GalerySection />
     <FAQSection />
-    <!-- <Footer /> -->
+    <Footer />
 </template>
