@@ -13,7 +13,7 @@ import Footer from '@/Partials/Footer.vue';
     <AboutSection />
     <!-- <SpecificationSection /> -->
     <WarrantySection />
-    <!-- <GalerySection /> -->
+    <GalerySection />
     <!-- <FAQSection /> -->
     <!-- <Footer /> -->
 </template>

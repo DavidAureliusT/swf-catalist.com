@@ -2,7 +2,7 @@
     <section id="WarrantySection" class="h-svh md:h-[50svh]">
         <div class="grid place-items-center h-full">
             <div class="relative container lg:px-28">
-                <h2 class="font-display text-black md:text-center leading-none text-[5rem] ">5 Years Warranty</h2>
+                <h2 class="font-display text-black md:text-center leading-none text-[5rem]">5 Years Warranty</h2>
                 <p class="text-xl text-body md:text-center leading-relaxed">E-WARRANTY officially issued by PT. SCUTO INDONESIA is valid for 5 years.</p>
                 <div class="max-w-xl mx-auto mt-8">
                     <div class="hidden md:flex place-items-center gap-2">
@@ -19,7 +19,7 @@
                             class="w-fit rounded-md py-4 text-sm border-2 focus:border-2 border-black focus:border-black focus:ring-0 transition-all" 
                             placeholder="0000-0000-0000-0000" />
                         </div>
-                        <div class="flex-none">
+                        <div class="flex-1">
                             <button class="w-full border-2 border-black rounded-md py-4 uppercase text-black hover:text-white hover:bg-black text-sm transition-all">Check</button>
                         </div>
                     </div>

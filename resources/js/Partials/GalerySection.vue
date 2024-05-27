@@ -1,18 +1,28 @@
+<script setup>
+import InstagramPhoto from '@/Components/InstagramPhoto.vue';
+const photos = [
+    'images/wf-services/3.jpg',
+    'images/wf-services/2.jpg',
+    'images/wf-services/4.jpg',
+    'images/wf-services/8.jpg',
+    'images/wf-services/9.jpg',
+    'images/wf-services/11.jpg',
+    'images/wf-services/12.jpg',
+    'images/wf-services/13.jpg',
+    'images/wf-services/14.jpg',
+    'images/wf-services/15.jpg',
+]
+</script>
 <template>
     <section id="GalerySection" class="h-svh">
-        <div class="relative pt-28 pb-32 overflow-hidden">
-            <h2 class="font-display text-black text-center text-7xl">Galery</h2>
-            <div class="flex flex-wrap gap-4 m-4">
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/3.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/2.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/4.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/8.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/9.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/11.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/12.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/13.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/14.jpg');"></div>
-                <div class="h-72 flex-1 aspect-square rounded-md bg-cover bg-center" style="background-image: url('images/wf-services/15.jpg');"></div>
+        <div class="relative container pt-28 pb-32 overflow-hidden">
+            <h2 class="font-display text-black md:text-center leading-none text-[5rem]">Galery</h2>
+            <div class="grid grid-cols-3 lg:grid-cols-5 gap-3 mt-3">
+                <InstagramPhoto v-for="(photo, index) in photos" :key="index" :image_url="photo">
+                    <div class="col-span-1 aspect-square bg-cover bg-center relative hover:shadow-lg hover:-translate-y-1 transition-all" :style="`background-image: url(${photo});`">
+                        <div class="absolute bottom-0 right-0 w-6 aspect-square bg-white grid place-items-center">🡵</div>
+                    </div>
+                </InstagramPhoto>
             </div>
         </div>
     </section>
