@@ -10,7 +10,6 @@ import Footer from '@/Partials/Footer.vue';
 
 <template>
     <HeroSection />
-    <!-- Hyperlink to https://store.scuto.co.id/ -->
     <AboutSection />
     <SpecificationSection />
     <WarrantySection />

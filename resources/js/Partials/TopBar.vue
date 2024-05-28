@@ -26,10 +26,14 @@
         </div>
       </div>
       <div id="trailing" class="flex-initial">
-        <div class="hidden lg:contents">
+        <div class="hidden lg:flex divide-x">
           <a href="#WarrantySection" 
-            class="uppercase pl-8 tracking-widest transition-all text-white hover:text-opacity-80">
+            class="flex-none uppercase pr-8 tracking-widest transition-all text-white hover:text-opacity-80">
             E-Warranty
+          </a>
+          <a href="https://store.scuto.co.id/" target="_blank"
+            class="flex-none uppercase pl-8 tracking-widest transition-all text-white hover:text-opacity-80">
+            Store
           </a>
         </div>
         <button id="collapsableMenuToggle" @click="toggleCollapsableMenuOverlay()"
@@ -52,6 +56,7 @@
         <a href="https://wa.me/6282298986916?text=Hi%20Scuto%20Windows%20Film,%20Saya%20Ingin%20Bertanya%20Untuk%20Pemasangan%20Pada%20Rumah" target="_blank" @click="toggleCollapsableMenuOverlay()" class="uppercase tracking-widest transition-all text-white hover:text-opacity-80">House</a>
         <hr class="border-white/10" >
         <a @click="toggleCollapsableMenuOverlay()" href="#WarrantySection" class="uppercase tracking-widest transition-all text-white hover:text-opacity-80">E-Warranty</a>
+        <a @click="toggleCollapsableMenuOverlay()" href="https://store.scuto.co.id/" target="_blank" class="uppercase tracking-widest transition-all text-white hover:text-opacity-80">Store</a>
       </nav>
     </div>
   </header>
