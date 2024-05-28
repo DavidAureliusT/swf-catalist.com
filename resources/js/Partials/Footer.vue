@@ -16,11 +16,11 @@
                     </div>
                     <div class="col-span-1 text-center md:text-left">
                         <p class="font-bold uppercase text-white">Head Office</p>
-                        <p class="text-white text-xs uppercase">Green Sedayu Bizpark DM16 No 50 Jl. Daan Mogot No.KM 18, Kalideres, Jakarta Barat, DKI Jakarta 11840</p>
+                        <p class="text-white uppercase">Green Sedayu Bizpark DM16 No 50 Jl. Daan Mogot No.KM 18, Kalideres, Jakarta Barat, DKI Jakarta 11840</p>
                     </div>
                     <div class="col-span-1 text-center md:text-left">
                         <p class="font-bold uppercase text-white">Opening Hour</p>
-                        <p class="text-white text-xs uppercase">Mon – Sun : 9 am – 7 pm</p>
+                        <p class="text-white uppercase">Mon – Sun : 9 am – 7 pm</p>
                     </div>
                     <div class="col-span-1 text-center md:text-left">
                         <p class="font-bold uppercase text-white">Hubungi Kami</p>
