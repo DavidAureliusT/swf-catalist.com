@@ -56,7 +56,7 @@ function scrollFunction() {
                     <div @click="_activeTypePreview = 'Savvy Black'" :class="{
                         'w-[20rem] flex-none py-3 uppercase font-bold text-2xl text-center rounded-l-md transition-all': true,
                         'bg-white hover:shadow-inner border': _activeTypePreview != 'Savvy Black',
-                        'bg-gray-900 shadow-inner text-white': _activeTypePreview == 'Savvy Black'
+                        'bg-gray-600 shadow-inner text-white': _activeTypePreview == 'Savvy Black'
                     }">Savvy Black</div>
                     <div @click="_activeTypePreview = 'Signature Black'" :class="{
                         'w-[20rem] flex-none py-3 uppercase font-bold text-2xl text-center rounded-r-md transition-all': true,
@@ -69,7 +69,7 @@ function scrollFunction() {
             <div class="md:hidden w-full py-4 px-3 text-center container uppercase font-bold" 
                     :class="{
                         'w-[20rem] flex-none py-3 uppercase font-bold text-center transition-all': true,
-                        'bg-black text-white hover:shadow-inner': _activeTypePreview == 'Savvy Black',
+                        'bg-gray-600 text-white hover:shadow-inner': _activeTypePreview == 'Savvy Black',
                         'bg-yellow-300 shadow-inner': _activeTypePreview == 'Signature Black'
                     }">
                 <div class="flex justify-between">
@@ -97,7 +97,7 @@ function scrollFunction() {
             <div class="container grid grid-cols-2">
                 <div class="col-span-1 pr-1">
                     <div class="py-4 mb-4 flex">
-                        <div class="py-3 bg-gray-900 text-white border-white w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Savvy Black</div>
+                        <div class="py-3 bg-gray-600 text-white border-white w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Savvy Black</div>
                     </div>
                     <ComparationSpecificationDisplay :default_brightness="100" :vlt="SAVVY_BLACK_SPEC_VLT_LEVEL" :uvr="SAVVY_BLACK_SPEC_TABLE.uvr" :irr="SAVVY_BLACK_SPEC_TABLE.irr" :tser="SAVVY_BLACK_SPEC_TABLE.tser" />
                 </div>
