@@ -1,6 +1,7 @@
 <script setup>
 import CarReflectUVLightPreview from '@/Components/CarReflectUVLightPreview.vue';
 import SpecificationDisplay from '@/Components/SpecificationDisplay.vue';
+import ComparationSpecificationDisplay from '@/Components/ComparationSpecificationDisplay.vue';
 
 import { onMounted, ref } from 'vue';
 
@@ -50,23 +51,35 @@ function scrollFunction() {
     <section id="SpecificationSection" class="h-svh relative">
 
         <div id="PreviewMode" class="absolute inset-0 transition-all" :class="{ 'opacity-0': _isShowComparation }">
-
-            <div id="selectType" class="relative container py-4 px-[18rem]">
-                <div class="flex cursor-pointer">
+            <div id="selectType" class="relative container py-4 hidden md:block">
+                <div class="flex justify-center cursor-pointer">
                     <div @click="_activeTypePreview = 'Savvy Black'" :class="{
-                        'flex-1 py-3 uppercase font-bold text-2xl text-center rounded-l-md transition-all': true,
+                        'w-[20rem] flex-none py-3 uppercase font-bold text-2xl text-center rounded-l-md transition-all': true,
                         'bg-white hover:shadow-inner border': _activeTypePreview != 'Savvy Black',
                         'bg-gray-900 shadow-inner text-white': _activeTypePreview == 'Savvy Black'
                     }">Savvy Black</div>
                     <div @click="_activeTypePreview = 'Signature Black'" :class="{
-                        'flex-1 py-3 uppercase font-bold text-2xl text-center rounded-r-md transition-all': true,
+                        'w-[20rem] flex-none py-3 uppercase font-bold text-2xl text-center rounded-r-md transition-all': true,
                         'bg-white hover:shadow-inner border': _activeTypePreview != 'Signature Black',
                         'bg-yellow-300 shadow-inner': _activeTypePreview == 'Signature Black'
                     }">Signature Black</div>
                 </div>
             </div>
 
-            <div id="specificationDisplay" class="relative h-[27vh] mt-10 container overflow-hidden">
+            <div class="md:hidden w-full py-4 px-3 text-center container uppercase font-bold" 
+                    :class="{
+                        'w-[20rem] flex-none py-3 uppercase font-bold text-center transition-all': true,
+                        'bg-black text-white hover:shadow-inner': _activeTypePreview == 'Savvy Black',
+                        'bg-yellow-300 shadow-inner': _activeTypePreview == 'Signature Black'
+                    }">
+                <div class="flex justify-between">
+                    <div @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡠</div>
+                    <p>{{ _activeTypePreview }}</p>
+                    <div @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡢</div>
+                </div>
+            </div>
+
+            <div id="specificationDisplay" class="relative lg:h-[30vh] md:h-[45vh] sm:h-svh container overflow-hidden mt-8">
                 <div v-if="_isOnThreshold" v-show="_activeTypePreview == 'Savvy Black'">
                     <SpecificationDisplay :vlt="SAVVY_BLACK_SPEC_VLT_LEVEL" :uvr="SAVVY_BLACK_SPEC_TABLE.uvr" :irr="SAVVY_BLACK_SPEC_TABLE.irr" :tser="SAVVY_BLACK_SPEC_TABLE.tser" />
                 </div>
@@ -75,84 +88,38 @@ function scrollFunction() {
                 </div>
             </div>
 
-            <div id="carReflectUVLightPreview" class="relative h-[55vh] mt-8 mb-10 overflow-hidden">
+            <div id="carReflectUVLightPreview" class="hidden md:block relative h-[55vh] mt-8 mb-10 overflow-hidden">
                 <CarReflectUVLightPreview v-if="_isOnThreshold" class="transition-all" />
             </div>
         </div>
 
-        <div id="ComparationMode" v-if="_isShowComparation" class="absolute inset-0 opacity-0 transition-all bg-black" :class="{ 'opacity-100': _isShowComparation }">
-            <div class="container flex gap-4 mt-12">
-                <div class="flex-1">
+        <div id="ComparationMode" v-if="_isShowComparation" class="absolute inset-0 opacity-0 transition-all" :class="{ 'opacity-100': _isShowComparation }">
+            <div class="container grid grid-cols-2">
+                <div class="col-span-1 pr-1">
                     <div class="py-4 mb-4 flex">
-                        <div class="py-3 bg-gray-900 text-white border border-white w-fit px-10 shadow-inner uppercase font-bold text-center rounded-md transition-all">Savvy Black</div>
+                        <div class="py-3 bg-gray-900 text-white border-white w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Savvy Black</div>
                     </div>
-                    <div style="background-image: url('images/road.jpg');" class="bg-cover w-full aspect-[8/7] rounded-lg relative"></div>
-                    
-                    <div class="grid grid-cols-4 mt-8">
-                        <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">30%</p>
-                            <p class="text-[0.6rem] text-white text-center">Visible Light Transmission</p>
-                            <div class="flex gap-6 mt-4">
-                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">40</div>
-                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">60</div>
-                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">80</div>
-                            </div>
-                        </div>
-                        <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">100%</p>
-                            <p class="text-[0.6rem] text-white text-center">UV Rejection</p>
-                        </div>
-                        <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">90%</p>
-                            <p class="text-[0.6rem] text-white text-center">IR Rejection</p>
-                        </div>
-                        <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">58%</p>
-                            <p class="text-[0.6rem] text-white text-center">Total Solar Energy Rejection</p>
-                        </div>
-                    </div>
-
+                    <ComparationSpecificationDisplay :vlt="SAVVY_BLACK_SPEC_VLT_LEVEL" :uvr="SAVVY_BLACK_SPEC_TABLE.uvr" :irr="SAVVY_BLACK_SPEC_TABLE.irr" :tser="SAVVY_BLACK_SPEC_TABLE.tser" />
                 </div>
-                <div class="flex-1">
-                    <div class="py-4 mb-4 flex flex-row-reverse">
-                        <div class="py-3 bg-yellow-300 w-fit px-10 shadow-inner uppercase font-bold text-center rounded-md transition-all">Signature Black</div>
+                <div class="col-span-1 pl-1">
+                    <div class="py-4 mb-4 flex">
+                        <div class="py-3 bg-yellow-300 w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Signature Black</div>
                     </div>
-                    <div style="background-image: url('images/road.jpg');" class="bg-cover w-full aspect-[8/7] rounded-lg"></div>
-                    <div class="grid grid-cols-4 mt-8">
-                        <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">35%</p>
-                            <p class="text-[0.6rem] text-white text-center">Visible Light Transmission</p>
-                            <div class="flex gap-6 mt-4">
-                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">40</div>
-                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">60</div>
-                                <div class="flex-1 text-white bg-body hover:text-black hover:bg-white cursor-pointer rounded-full aspect-square grid place-items-center">80</div>
-                            </div>
-                        </div>
-                        <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">100%</p>
-                            <p class="text-[0.6rem] text-white text-center">UV Rejection</p>
-                        </div>
-                        <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">99%</p>
-                            <p class="text-[0.6rem] text-white text-center">IR Rejection</p>
-                        </div>
-                        <div class="col-span-1">
-                            <p class="font-display leading-none text-white text-[4rem] text-center">65%</p>
-                            <p class="text-[0.6rem] text-white text-center">Total Solar Energy Rejection</p>
-                        </div>
-                    </div>
+                    <ComparationSpecificationDisplay :vlt="SIGNATURE_BLACK_SPEC_VLT_LEVEL" :uvr="SIGNATURE_BLACK_SPEC_TABLE.uvr" :irr="SIGNATURE_BLACK_SPEC_TABLE.irr" :tser="SIGNATURE_BLACK_SPEC_TABLE.tser" />
                 </div>
             </div>
         </div>
 
-        <div class="container h-full">
-            <button @click="_isShowComparation = !_isShowComparation" class="absolute bottom-10 primary_button border-black text-black hover:bg-gray-200 flex gap-4" :class="{ 'bg-gray-50 text-black shadow-inner': _isShowComparation }">
-                <div class="w-11 h-5 aspect-square flex gap-1">
-                    <div class="flex-1 bg-black ring-1 ring-white rounded-sm rounded-br-lg"></div>
-                    <div class="flex-1 bg-black ring-1 ring-white rounded-sm rounded-bl-lg"></div>
-                </div>
-                <p>Comparation</p>
-            </button>
+        <div class=" h-full">
+            <div class="absolute bottom-10 inset-x-0 grid place-items-center md:place-items-start container">
+                <button @click="_isShowComparation = !_isShowComparation" class="primary_button border-black text-black hover:bg-gray-200 flex gap-4" :class="{ 'bg-gray-50 text-black shadow-inner': _isShowComparation }">
+                    <div class="w-11 h-5 aspect-square flex gap-1">
+                        <div class="flex-1 bg-black ring-1 ring-white rounded-sm rounded-br-lg"></div>
+                        <div class="flex-1 bg-black ring-1 ring-white rounded-sm rounded-bl-lg"></div>
+                    </div>
+                    <p>Comparation</p>
+                </button>
+            </div>
         </div>
 
     </section>
