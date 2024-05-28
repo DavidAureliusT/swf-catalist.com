@@ -99,13 +99,13 @@ function scrollFunction() {
                     <div class="py-4 mb-4 flex">
                         <div class="py-3 bg-gray-900 text-white border-white w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Savvy Black</div>
                     </div>
-                    <ComparationSpecificationDisplay :vlt="SAVVY_BLACK_SPEC_VLT_LEVEL" :uvr="SAVVY_BLACK_SPEC_TABLE.uvr" :irr="SAVVY_BLACK_SPEC_TABLE.irr" :tser="SAVVY_BLACK_SPEC_TABLE.tser" />
+                    <ComparationSpecificationDisplay :default_brightness="100" :vlt="SAVVY_BLACK_SPEC_VLT_LEVEL" :uvr="SAVVY_BLACK_SPEC_TABLE.uvr" :irr="SAVVY_BLACK_SPEC_TABLE.irr" :tser="SAVVY_BLACK_SPEC_TABLE.tser" />
                 </div>
                 <div class="col-span-1 pl-1">
                     <div class="py-4 mb-4 flex">
                         <div class="py-3 bg-yellow-300 w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Signature Black</div>
                     </div>
-                    <ComparationSpecificationDisplay :vlt="SIGNATURE_BLACK_SPEC_VLT_LEVEL" :uvr="SIGNATURE_BLACK_SPEC_TABLE.uvr" :irr="SIGNATURE_BLACK_SPEC_TABLE.irr" :tser="SIGNATURE_BLACK_SPEC_TABLE.tser" />
+                    <ComparationSpecificationDisplay :default_brightness="88" :vlt="SIGNATURE_BLACK_SPEC_VLT_LEVEL" :uvr="SIGNATURE_BLACK_SPEC_TABLE.uvr" :irr="SIGNATURE_BLACK_SPEC_TABLE.irr" :tser="SIGNATURE_BLACK_SPEC_TABLE.tser" />
                 </div>
             </div>
         </div>

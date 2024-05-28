@@ -1,5 +1,5 @@
 <template>
-    <div style="background-image: url('images/road.jpg');" class="bg-cover w-full md:aspect-[8/7] aspect-[8/10]"></div>
+    <div style="background-image: url('images/road.jpg');" class="bg-cover w-full md:aspect-[8/7] aspect-[8/10]" :style="`filter: brightness(${default_brightness-(_selectedLevel/3)}%);`"></div>
     <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mt-4">
         <div class="col-span-1">
             <p class="font-display leading-none text-[4rem] text-center">{{ vlt[_selectedLevel] }}%</p>
@@ -33,6 +33,7 @@
 import { ref } from 'vue';
 
 const props = defineProps({
+    default_brightness: Number,
     vlt: Object,
     uvr: Number,
     irr: Number,
