@@ -4,7 +4,7 @@
             <p class="text-lg font-bold uppercase">{{ props.question }}</p>
             <button class="text-2xl uppercase">{{ _show ? '-' : '+' }}</button>
         </div>
-        <div class="py-1" :class="{'hidden' : !_show }"  >
+        <div class="py-1 pr-10" :class="{'hidden' : !_show }"  >
             <p>{{ props.answer }}</p>
         </div>
     </div>

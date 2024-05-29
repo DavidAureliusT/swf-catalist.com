@@ -4,6 +4,7 @@ import AboutSection from '@/Partials/AboutSection.vue';
 import SpecificationSection from '@/Partials/SpecificationSection.vue';
 import WarrantySection from '@/Partials/WarrantySection.vue';
 import GalerySection from '@/Partials/GalerySection.vue';
+import OutletSection from '@/Partials/OutletSection.vue';
 import FAQSection from '@/Partials/FAQSection.vue';
 import Footer from '@/Partials/Footer.vue';
 </script>
@@ -14,7 +15,7 @@ import Footer from '@/Partials/Footer.vue';
     <SpecificationSection />
     <WarrantySection />
     <GalerySection />
-    <!-- Outlet -->
+    <OutletSection />
     <FAQSection />
     <Footer />
 </template>
