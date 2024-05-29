@@ -3,22 +3,9 @@ import CarReflectUVLightPreview from '@/Components/CarReflectUVLightPreview.vue'
 import SpecificationDisplay from '@/Components/SpecificationDisplay.vue';
 import ComparationSpecificationDisplay from '@/Components/ComparationSpecificationDisplay.vue';
 
-import { onMounted, ref } from 'vue';
+import { PhArrowRight, PhArrowLeft } from "@phosphor-icons/vue";
 
-/**
- * * Preview Savvy & Signature Black (Destop)
- * *    Ganti Tipe WF (Destop)
- * *    Tampilan Spec (Destop)
- * *       Ganti Level Keredupan (Destop)
- * *    Tampilkan Animasi Mobil (Destop)
- * 
- * ? Comparation Savvy & Signature Black
- * ?    Tampilan preview tampilan
- * ?        Tampilan Spec
- * ?            Ganti Level Keredupan
- * 
- * * Tombol ganti mode
- */
+import { onMounted, ref } from 'vue';
 
 const SAVVY_BLACK_SPEC_TABLE = { uvr: 100, irr: 90, tser: 58 };
 const SAVVY_BLACK_SPEC_VLT_LEVEL = { 40: 30, 60: 14, 80: 6 };
@@ -52,18 +39,6 @@ function scrollFunction() {
 
         <div id="PreviewMode" class="absolute inset-0 transition-all" :class="{ 'opacity-0': _isShowComparation }">
             <div id="selectType" class="relative container py-4">
-                <!-- <div class="flex justify-center cursor-pointer">
-                    <div @click="_activeTypePreview = 'Savvy Black'" :class="{
-                        'w-[20rem] flex-none py-3 uppercase text-2xl text-center rounded-l-full transition-all bg-[#C9C9C9]': true,
-                        'hover:shadow-inner': _activeTypePreview != 'Savvy Black',
-                        'font-bold shadow-inner': _activeTypePreview == 'Savvy Black'
-                    }">Savvy Black</div>
-                    <div @click="_activeTypePreview = 'Signature Black'" :class="{
-                        'w-[20rem] flex-none py-3 uppercase text-2xl text-center rounded-r-full transition-all bg-[#AF865E] text-white': true,
-                        'hover:shadow-inner': _activeTypePreview != 'Signature Black',
-                        'font-bold shadow-inner text-white': _activeTypePreview == 'Signature Black'
-                    }">Signature Black</div>
-                </div> -->
                 <div class="container grid place-items-center">
                     <div class="md:w-[50rem] p-5 text-center text-xl uppercase font-bold rounded-full" 
                         :class="{
@@ -72,26 +47,17 @@ function scrollFunction() {
                             'bg-[#AF865E] shadow-inner text-white': _activeTypePreview == 'Signature Black'
                         }">
                         <div class="flex justify-between">
-                            <div class="hover:opacity-50 cursor-pointer" @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡠</div>
+                            <div class="hover:opacity-50 cursor-pointer" @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >
+                                <ph-arrow-left :size="32" />
+                            </div>
                             <p>{{ _activeTypePreview }}</p>
-                            <div class="hover:opacity-50 cursor-pointer" @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡢</div>
+                            <div class="hover:opacity-50 cursor-pointer" @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >
+                                <ph-arrow-right :size="32" />
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-
-            <!-- <div class="md:hidden w-full py-4 px-3 text-center container uppercase font-bold" 
-                    :class="{
-                        'w-[20rem] flex-none py-3 uppercase font-bold text-center transition-all': true,
-                        'bg-[#C9C9C9] hover:shadow-inner': _activeTypePreview == 'Savvy Black',
-                        'bg-[#AF865E] shadow-inner text-white': _activeTypePreview == 'Signature Black'
-                    }">
-                <div class="flex justify-between">
-                    <div @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡠</div>
-                    <p>{{ _activeTypePreview }}</p>
-                    <div @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡢</div>
-                </div>
-            </div> -->
 
             <div id="specificationDisplay" class="relative lg:h-[30vh] md:h-[45vh] sm:h-svh container overflow-hidden mt-8">
                 <div v-if="_isOnThreshold" v-show="_activeTypePreview == 'Savvy Black'">

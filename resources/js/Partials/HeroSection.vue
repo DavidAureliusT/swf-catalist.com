@@ -17,13 +17,15 @@
                 </div>
             </div>
             <div class="flex justify-center items-center h-32">
-                <p class="text-white animate-bounce text-xl lg:text-4xl">🡣</p>
+                <p class="text-white animate-bounce text-xl lg:text-4xl"><ph-arrow-down :size="32" /></p>
             </div>
         </div>
     </section>
 </template>
 
 <script setup>
+    import { PhArrowDown } from "@phosphor-icons/vue";
+
     import TopBar from '@/Partials/TopBar.vue';
     import { ref, onMounted } from 'vue';
 

@@ -2,6 +2,8 @@
 import { TransitionRoot, TransitionChild, Dialog, DialogPanel } from '@headlessui/vue';
 import { ref } from 'vue'
 
+import { PhArrowUpRight } from "@phosphor-icons/vue";
+
 const props = defineProps({
     image_url : String
 })
@@ -13,7 +15,9 @@ function toggleModal() { isOpen.value = !isOpen.value; }
 
 <template>
     <div @click="toggleModal()">
-        <slot />
+        <div class="col-span-1 aspect-square bg-cover bg-center relative hover:shadow-lg hover:-translate-y-1 transition-all" :style="`background-image: url(${image_url});`">
+            <div class="absolute bottom-0 right-0 w-6 aspect-square bg-white grid place-items-center"><ph-arrow-up-right :size="22" /></div>
+        </div>
     </div>
     <TransitionRoot appear :show="isOpen" as="template">
         <Dialog as="div" @close="toggleModal()" class="relative z-10">
