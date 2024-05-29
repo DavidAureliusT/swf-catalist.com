@@ -51,33 +51,47 @@ function scrollFunction() {
     <section id="SpecificationSection" class="h-svh relative">
 
         <div id="PreviewMode" class="absolute inset-0 transition-all" :class="{ 'opacity-0': _isShowComparation }">
-            <div id="selectType" class="relative container py-4 hidden md:block">
-                <div class="flex justify-center cursor-pointer">
+            <div id="selectType" class="relative container py-4">
+                <!-- <div class="flex justify-center cursor-pointer">
                     <div @click="_activeTypePreview = 'Savvy Black'" :class="{
-                        'w-[20rem] flex-none py-3 uppercase font-bold text-2xl text-center rounded-l-md transition-all': true,
-                        'bg-white hover:shadow-inner border': _activeTypePreview != 'Savvy Black',
-                        'bg-gray-600 shadow-inner text-white': _activeTypePreview == 'Savvy Black'
+                        'w-[20rem] flex-none py-3 uppercase text-2xl text-center rounded-l-full transition-all bg-[#C9C9C9]': true,
+                        'hover:shadow-inner': _activeTypePreview != 'Savvy Black',
+                        'font-bold shadow-inner': _activeTypePreview == 'Savvy Black'
                     }">Savvy Black</div>
                     <div @click="_activeTypePreview = 'Signature Black'" :class="{
-                        'w-[20rem] flex-none py-3 uppercase font-bold text-2xl text-center rounded-r-md transition-all': true,
-                        'bg-white hover:shadow-inner border': _activeTypePreview != 'Signature Black',
-                        'bg-yellow-300 shadow-inner': _activeTypePreview == 'Signature Black'
+                        'w-[20rem] flex-none py-3 uppercase text-2xl text-center rounded-r-full transition-all bg-[#AF865E] text-white': true,
+                        'hover:shadow-inner': _activeTypePreview != 'Signature Black',
+                        'font-bold shadow-inner text-white': _activeTypePreview == 'Signature Black'
                     }">Signature Black</div>
+                </div> -->
+                <div class="container grid place-items-center">
+                    <div class="md:w-[50rem] p-5 text-center text-xl uppercase font-bold rounded-full" 
+                        :class="{
+                            'w-[20rem] flex-none uppercase font-bold text-center transition-all': true,
+                            'bg-[#C9C9C9] hover:shadow-inner': _activeTypePreview == 'Savvy Black',
+                            'bg-[#AF865E] shadow-inner text-white': _activeTypePreview == 'Signature Black'
+                        }">
+                        <div class="flex justify-between">
+                            <div class="hover:opacity-50 cursor-pointer" @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡠</div>
+                            <p>{{ _activeTypePreview }}</p>
+                            <div class="hover:opacity-50 cursor-pointer" @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡢</div>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <div class="md:hidden w-full py-4 px-3 text-center container uppercase font-bold" 
+            <!-- <div class="md:hidden w-full py-4 px-3 text-center container uppercase font-bold" 
                     :class="{
                         'w-[20rem] flex-none py-3 uppercase font-bold text-center transition-all': true,
-                        'bg-gray-600 text-white hover:shadow-inner': _activeTypePreview == 'Savvy Black',
-                        'bg-yellow-300 shadow-inner': _activeTypePreview == 'Signature Black'
+                        'bg-[#C9C9C9] hover:shadow-inner': _activeTypePreview == 'Savvy Black',
+                        'bg-[#AF865E] shadow-inner text-white': _activeTypePreview == 'Signature Black'
                     }">
                 <div class="flex justify-between">
                     <div @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡠</div>
                     <p>{{ _activeTypePreview }}</p>
                     <div @click="_activeTypePreview = _activeTypePreview == 'Signature Black' ?  'Savvy Black' : 'Signature Black'" >🡢</div>
                 </div>
-            </div>
+            </div> -->
 
             <div id="specificationDisplay" class="relative lg:h-[30vh] md:h-[45vh] sm:h-svh container overflow-hidden mt-8">
                 <div v-if="_isOnThreshold" v-show="_activeTypePreview == 'Savvy Black'">
@@ -97,13 +111,13 @@ function scrollFunction() {
             <div class="container grid grid-cols-2">
                 <div class="col-span-1 pr-1">
                     <div class="py-4 mb-4 flex">
-                        <div class="py-3 bg-gray-600 text-white border-white w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Savvy Black</div>
+                        <div class="py-3 bg-[#C9C9C9] w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Savvy Black</div>
                     </div>
                     <ComparationSpecificationDisplay :default_brightness="100" :vlt="SAVVY_BLACK_SPEC_VLT_LEVEL" :uvr="SAVVY_BLACK_SPEC_TABLE.uvr" :irr="SAVVY_BLACK_SPEC_TABLE.irr" :tser="SAVVY_BLACK_SPEC_TABLE.tser" />
                 </div>
                 <div class="col-span-1 pl-1">
                     <div class="py-4 mb-4 flex">
-                        <div class="py-3 bg-yellow-300 w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Signature Black</div>
+                        <div class="py-3 bg-[#AF865E] text-white w-fit px-10 shadow-inner uppercase font-bold text-center transition-all">Signature Black</div>
                     </div>
                     <ComparationSpecificationDisplay :default_brightness="88" :vlt="SIGNATURE_BLACK_SPEC_VLT_LEVEL" :uvr="SIGNATURE_BLACK_SPEC_TABLE.uvr" :irr="SIGNATURE_BLACK_SPEC_TABLE.irr" :tser="SIGNATURE_BLACK_SPEC_TABLE.tser" />
                 </div>

@@ -5,7 +5,7 @@
                 <div class="grid grid-flow-row md:grid-flow-col grid-cols-1 md:grid-cols-4 gap-12">
                     <div class="col-span-1">
                         <img src="../../images/scuto-windows-film.svg" class="hover:opacity-80 transition-all w-full"></img>
-                        <div class="flex items-center justify-around">
+                        <div class="flex items-center">
                             <div class="flex-none grid place-items-center">
                                 <img class="object-contain h-14" src="../../images/logo-usa-advanced-technologies.png"></img>
                             </div>

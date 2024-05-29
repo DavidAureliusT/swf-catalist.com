@@ -3,7 +3,7 @@
     <div class="grid place-items-center h-full">
         <div class="relative container pt-28 pb-32">
             <h2 class="font-display text-black md:text-center leading-none text-[5rem]">Outlet</h2>
-            <p class="text-xl text-body md:text-center leading-relaxed">SWF Available on:</p>
+            <p class="text-xl text-body md:text-center leading-relaxed">Scuto Windows Film's Available at:</p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-8">
                 <div class="cols-span-1 py-2" v-for="(outlet, index) in outlets" :key="index">
                     <OutletListItem :name="outlet.name" :address="outlet.address" :province="outlet.province" />
