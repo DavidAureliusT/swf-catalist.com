@@ -2,13 +2,23 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar{
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
 @layer components {
   .container {
-    @apply mx-auto max-w-xs md:max-w-3xl lg:max-w-7xl
+    @apply mx-auto max-w-[22rem] md:max-w-3xl lg:max-w-7xl
   }
 
   .primary_button {
-    @apply bg-red hover:bg-white hover:text-black transition-all text-white text-center text-xs md:text-sm w-full md:w-fit font-bold py-1 md:py-2 px-1 md:px-4 rounded-md uppercase tracking-wide
+    @apply text-white text-sm font-bold tracking-wider uppercase rounded-sm border border-white hover:bg-white hover:text-black transition-all px-7 py-3
   }
 
   .secondary_button {
@@ -17,6 +27,7 @@
 }
 
 @layer base {
+  
   @font-face {
     font-family: 'Montserrat';
     src: url('../fonts/Montserrat-Medium.woff') format('woff');
