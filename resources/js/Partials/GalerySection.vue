@@ -14,7 +14,7 @@ const photos = [
 ]
 </script>
 <template>
-    <section id="GalerySection" class="lg:h-svh">
+    <section id="GalerySection">
         <div class="relative container pt-28 pb-32 overflow-hidden">
             <h2 class="font-display text-black md:text-center leading-none text-[5rem]">Galery</h2>
             <div class="grid grid-cols-3 lg:grid-cols-5 gap-3 mt-8">
