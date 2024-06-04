@@ -25,7 +25,7 @@ function checkWarranty() {
         <div class="grid place-items-center pt-[10rem]">
             <div class="relative container lg:px-28">
                 <h2 class="font-display md:text-center leading-none text-[5rem]">5 Years Warranty</h2>
-                <p class="text-xl text-body md:text-center leading-relaxed">E-WARRANTY officially issued by PT. SCUTO INDONESIA is valid for 5 years.</p>
+                <p class="text-xl text-white md:text-center leading-relaxed">E-WARRANTY officially issued by PT. SCUTO INDONESIA is valid for 5 years.</p>
                 <div class="max-w-xl mx-auto mt-8">
                     <div class="flex place-items-center gap-2">
                         <div class="flex-1 md:w-96">
@@ -38,7 +38,7 @@ function checkWarranty() {
                         </div>
                     </div>
                     <div class="mt-3 flex flex-col gap-2">
-                        <p v-if="response.length == 0" class="text-white transition-all" :class="{'text-green-500' : cardNumber.length == 16}" >*Require ({{ cardNumber.length }}/16) Digits Card Number</p>
+                        <p v-if="response.length == 0" class="transition-all" :class="{'text-green-500' : cardNumber.length == 16, 'text-white': cardNumber.length != 16}" >*Require ({{ cardNumber.length }}/16) Digits Card Number</p>
                         <p class="text-orange-500">{{ response }}</p>
                         <p v-if="isLoading" class="animate-pulse text-orange-500">Loading..</p>
                     </div>
