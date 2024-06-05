@@ -20,9 +20,7 @@ onMounted(() => {
     }, (1 * 1000));
 });
 
-
 const carPositionClasses = ref('');
 const lineOverlayPositionClasses = ref('');
-
 
 </script>
