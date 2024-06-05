@@ -4,6 +4,7 @@
     import HeroSection from '@/Partials/V3/HeroSection.vue';
     import AdvantageSection from '@/Partials/V3/AdvantageSection.vue';
     import PerformanceSection from '@/Partials/V3/PerformanceSection.vue';
+    import InstalationSection from '@/Partials/V3/InstalationSection.vue';
 </script>
 
 <template>
@@ -12,4 +13,5 @@
     <HeroSection />
     <AdvantageSection />
     <PerformanceSection />
+    <InstalationSection />
 </template>

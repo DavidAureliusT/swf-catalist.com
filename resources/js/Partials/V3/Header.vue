@@ -3,7 +3,7 @@
 </script>
 <template>
     <header :class="[
-        'bg-gradient-to-b from-zinc-800/100 to-zinc-800/0',
+        'bg-gradient-to-b from-dark/100 to-dark/0',
         'fixed top-0 inset-x-0 z-20'
         ]" >
         <div :class="[
