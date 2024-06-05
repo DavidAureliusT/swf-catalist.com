@@ -26,7 +26,7 @@
 <script setup>
     import { PhArrowDown } from "@phosphor-icons/vue";
 
-    import TopBar from '@/Partials/TopBar.vue';
+    import TopBar from '@/Partials/V2/TopBar.vue';
     import { ref, onMounted } from 'vue';
 
     const TIME_INTERVAL = 6;
