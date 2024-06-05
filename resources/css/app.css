@@ -16,18 +16,20 @@
   .container {
     @apply mx-auto max-w-[22rem] md:max-w-3xl lg:max-w-7xl
   }
-
   .primary_button {
-    @apply text-white text-sm font-bold tracking-wider uppercase rounded-sm border border-white hover:bg-white hover:text-black transition-all px-7 py-3
+    @apply text-white text-xs font-bold tracking-wider uppercase rounded-[5px] bg-primary hover:bg-white hover:text-black transition-all px-7 py-3
+  }
+  .secondary_button {
+    @apply text-white text-xs font-bold tracking-wider uppercase rounded-[5px] border-2 border-white hover:bg-white hover:text-black transition-all px-7 py-3
   }
 
-  .secondary_button {
+  
+  /* .secondary_button {
     @apply hover:bg-white hover:text-black transition-all text-white text-center text-xs md:text-sm w-full md:w-fit font-bold py-1 md:py-2 px-1 md:px-4 border border-white rounded-md uppercase tracking-wide
-  }
+  } */
 }
 
 @layer base {
-  
   @font-face {
     font-family: 'Montserrat';
     src: url('../fonts/Montserrat-Medium.woff') format('woff');
@@ -42,7 +44,6 @@
     font-style: italic;
     font-display: swap;
   }
-  
   @font-face {
     font-family: 'Montserrat';
     src: url('../fonts/Montserrat-Bold.woff') format('woff');
@@ -50,7 +51,6 @@
     font-style: normal;
     font-display: swap;
   }
-  
   @font-face {
     font-family: 'Montserrat';
     src: url('../fonts/Montserrat-Bold.woff') format('woff');
@@ -58,7 +58,6 @@
     font-style: italic;
     font-display: swap;
   }
-  
   @font-face {
     font-family: 'Montserrat';
     src: url('../fonts/Montserrat-Black.woff') format('woff');
@@ -66,7 +65,6 @@
     font-style: normal;
     font-display: swap;
   }
-  
   @font-face {
     font-family: 'Montserrat';
     src: url('../fonts/Montserrat-Black.woff') format('woff');
@@ -74,7 +72,6 @@
     font-style: italic;
     font-display: swap;
   }
-
   @font-face {
     font-family: 'Bebas Neue';
     src: url('../fonts/BebasNeue-Regular.woff') format('woff');
@@ -82,5 +79,4 @@
     font-style: normal;
     font-display: swap;
   }
-
 }

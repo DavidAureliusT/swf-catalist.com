@@ -11,16 +11,25 @@ export default {
     ],
 
     theme: {
+        fontSize: {
+            'xs': '12px',
+            'sm': '16px',
+            'base': '20px',
+            'lg': '36px',
+            'xl': '92px',
+            '2xl': '125px'
+        },
         extend: {
             fontFamily: {
-                'sans': ['"Montserrat"', '"Bebas Neue"', ...defaultTheme.fontFamily.sans],
+                'sans': ['"Montserrat"', ...defaultTheme.fontFamily.sans],
                 'display': ['"Bebas Neue"'],
               },
               colors: {
-                'white': '#FAFAFA',
-                'black': '#050505',
-                'body': '#3d3d3d',
-                'red': '#EC1C24',
+                'dark': '#242424',
+                'light': '#F5F5F7',
+                'primary': '#970006',
+                'gold': '#AF865E',
+                'silver': '#C9C9C9',
               },
         },
     },
