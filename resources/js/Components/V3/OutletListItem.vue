@@ -1,0 +1,53 @@
+<script setup>
+import { TransitionRoot, TransitionChild, Dialog, DialogPanel } from '@headlessui/vue';
+import { ref } from 'vue'
+
+const props = defineProps({
+    name : String,
+    province : String,
+    address : String,
+})
+
+const isOpen = ref(false)
+function toggleModal() { isOpen.value = !isOpen.value; }
+
+</script>
+
+<template>
+    <div @click="toggleModal()">
+        <p class="cursor-pointer text-white hover:text-white/50 transition-all">{{ province }} - {{ name }}</p>
+    </div>
+    <TransitionRoot appear :show="isOpen" as="template">
+        <Dialog as="div" @close="toggleModal()" class="relative z-10">
+            <TransitionChild
+                as="template"
+                enter="duration-300 ease-out"
+                enter-from="opacity-0"
+                leave="duration-200 ease-in"
+                enter-to="opacity-100"
+                leave-from="opacity-100"
+                leave-to="opacity-0"
+            >
+                <div class="fixed inset-0 bg-black/50" />
+            </TransitionChild>
+            <div class="fixed inset-0 overflow-y-auto">
+                <div class="flex min-h-full items-center justify-center p-4 text-center">
+                    <TransitionChild
+                        as="template"
+                        enter="duration-300 ease-out"
+                        enter-from="opacity-0 scale-95"
+                        enter-to="opacity-100 scale-100"
+                        leave="duration-200 ease-in"
+                        leave-from="opacity-100 scale-100"
+                        leave-to="opacity-0 scale-95"
+                    >
+                        <DialogPanel class="w-full max-w-md transform overflow-hidden bg-white text-left align-middle shadow-xl transition-all p-4" >
+                            <p class="font-bold pb-1">Address</p>
+                            <p>{{ address }}</p>
+                        </DialogPanel>
+                    </TransitionChild>
+                </div>
+            </div>
+        </Dialog>
+    </TransitionRoot>
+</template>
