@@ -1,0 +1,15 @@
+<template>
+    <div class="h-svh relative flex items-center pb-[10vh]" id="Galery">
+        <div :class="[
+            'px-[70px] w-full',
+            'grid grid-cols-5 gap-[25px]',
+            ]">
+            <div :class="['col-span-5']">
+                <h3 class="text-lg font-bold text-white uppercase">Galery</h3>
+            </div>
+            <div :class="['col-span-4 row-span-2 aspect-[4/2] bg-dark/50']">
+                
+            </div>
+        </div>
+    </div>
+</template>

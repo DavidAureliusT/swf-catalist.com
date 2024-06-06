@@ -16,6 +16,9 @@
 
 <template>
     <div class="h-svh relative flex items-center" id="Performance">
+        <div class="absolute right-0 left-0 top-0 bottom-0 -z-10" style="filter: brightness(.20) grayscale(100%);" >
+            <img src="@/../images/daytime-background.jpg" alt="" class="h-full w-full object-cover">
+        </div>
         <div :class="[
             'px-[70px] w-full',
             'grid grid-cols-5 gap-[25px]',
@@ -59,8 +62,8 @@
                 <p class="text-sm text-white text-center">Total Solar Energy Rejection</p>
             </div>
             <div :class="[
-                'relative h-[400px] bg-dark',
-                'col-start-1 col-span-4']">
+                'relative bg-dark/10 backdrop-blur-[25px]',
+                'col-start-1 col-span-4 row-span-2 aspect-[5/2]']">
                 <!-- <CarReflectUVLightPreview /> -->
             </div>
         </div>

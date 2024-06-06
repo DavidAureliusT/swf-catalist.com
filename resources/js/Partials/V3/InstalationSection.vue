@@ -1,11 +1,13 @@
 <template>
-    <div class="h-svh relative flex items-center pb-[10vh]" id="Installation">
+    <div :class="[
+        'h-svh relative flex items-center pb-[10vh]',
+        'bg-gradient-to-tl from-dark/90 to-transpaent']" id="Installation">
         <div :class="[
             'px-[70px] w-full',
             'grid grid-cols-5 gap-[25px]',
             ]">
             <div :class="['col-span-5']">
-                <h3 class="text-lg font-bold text-white uppercase text-center">Installation</h3>
+                <h3 class="text-lg font-bold text-white uppercase">Installation</h3>
             </div>
             <div :class="[
                 'col-start-1 col-span-1 aspect-square',
