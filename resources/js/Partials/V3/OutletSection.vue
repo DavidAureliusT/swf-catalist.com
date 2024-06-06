@@ -230,7 +230,7 @@ const outlets = [
             <div :class="['col-span-5']">
                 <h3 class="text-lg font-bold text-white uppercase">Outlets</h3>
             </div>
-            <div :class="['col-span-4 row-span-2 aspect-[4/2] overflow-y-scroll']">
+            <div :class="['col-span-4 row-span-2 aspect-[4/2.1] overflow-y-scroll']">
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-8">
                     <div class="cols-span-1 py-2" v-for="(outlet, index) in outlets" :key="index">
                         <OutletListItem :name="outlet.name" :address="outlet.address" :province="outlet.province" />
