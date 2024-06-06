@@ -13,6 +13,9 @@
 }
 
 @layer components {
+  * {
+    overscroll-behavior: none;
+  }
   html {
     scrollbar-width: none;
     scroll-snap-type: y mandatory;
