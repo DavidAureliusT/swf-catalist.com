@@ -1,5 +1,5 @@
 <template>
-    <div class="h-svh relative flex items-center pb-[10vh]" id="Outlets">
+    <section class="h-svh relative flex items-center pb-[10vh]" id="Outlets">
         <div :class="[
             'px-[70px] w-full',
             'grid grid-cols-5 gap-[25px]',
@@ -11,5 +11,5 @@
                 
             </div>
         </div>
-    </div>
+    </section>
 </template>

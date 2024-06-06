@@ -1,5 +1,5 @@
 <template>
-    <div class="h-svh relative flex items-center pb-[10vh]" id="Warranty">
+    <section class="h-svh relative flex items-center pb-[10vh]" id="Warranty">
         <div class="absolute right-0 left-0 top-0 bottom-0 -z-10 brightness-[.3]">
             <img src="@/../images/black-car-right-side.png" alt="" class="h-full w-full object-cover">
         </div>
@@ -16,5 +16,5 @@
                 
             </div>
         </div>
-    </div>
+    </section>
 </template>

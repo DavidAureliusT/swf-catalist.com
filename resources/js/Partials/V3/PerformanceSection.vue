@@ -15,10 +15,12 @@
 </script>
 
 <template>
-    <div class="h-svh relative flex items-center" id="Performance">
-        <div class="absolute right-0 left-0 top-0 bottom-0 -z-10" style="filter: brightness(.20) grayscale(100%);" >
+    <section :class="[
+        'h-svh relative flex items-center',
+        'bg-gradient-to-r from-dark/70 to-transparent',]" id="Performance">
+        <!-- <div class="absolute right-0 left-0 top-0 bottom-0 -z-10" style="filter: brightness(.20) grayscale(100%);" >
             <img src="@/../images/daytime-background.jpg" alt="" class="h-full w-full object-cover">
-        </div>
+        </div> -->
         <div :class="[
             'px-[70px] w-full',
             'grid grid-cols-5 gap-[25px]',
@@ -62,10 +64,10 @@
                 <p class="text-sm text-white text-center">Total Solar Energy Rejection</p>
             </div>
             <div :class="[
-                'relative bg-dark/10 backdrop-blur-[25px]',
+                'relative bg-light/10',
                 'col-start-1 col-span-4 row-span-2 aspect-[5/2]']">
                 <!-- <CarReflectUVLightPreview /> -->
             </div>
         </div>
-    </div>
+    </section>
 </template>

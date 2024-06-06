@@ -1,7 +1,7 @@
 <template>
-    <div :class="[
+    <section :class="[
         'h-svh relative flex items-center pb-[10vh]',
-        'bg-gradient-to-br from-dark/90 to-transparent']" id="Advantage">
+        'bg-gradient-to-r from-dark/70 to-transparent']" id="Advantage">
         <div :class="[
             'px-[70px]',
             'grid grid-cols-5 gap-[25px]']">
@@ -56,5 +56,5 @@
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 </template>
