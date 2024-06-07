@@ -18,7 +18,7 @@
     <AdvantageSection />
     <PerformanceSection />
     <InstalationSection />
-    <WarrantySection />
+    <!-- <WarrantySection /> -->
     <OutletSection />
     <GalerySection />
     <FAQSection />

@@ -1,5 +1,5 @@
 <script setup>
-    import { PhInstagramLogo, PhEnvelope, PhWhatsappLogo, PhFacebookLogo } from "@phosphor-icons/vue";
+    import { PhInstagramLogo, PhEnvelope, PhWhatsappLogo, PhFacebookLogo, PhShieldCheck } from "@phosphor-icons/vue";
 </script>
 <template>
     <header :class="[

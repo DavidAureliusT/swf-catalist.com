@@ -21,7 +21,7 @@ const photos = [
                 <h3 class="text-lg font-bold text-white uppercase">Galery</h3>
             </div>
             <div :class="['col-span-4 row-span-2 aspect-[4/2.09] overflow-y-scroll']">
-                <div class="grid grid-cols-4 gap-[25px]">
+                <div class="grid grid-cols-3 gap-[25px]">
                     <InstagramPhoto v-for="(photo, index) in photos" :key="index" :image_url="photo" />
                 </div>
             </div>
