@@ -15,7 +15,7 @@ function toggleModal() { isOpen.value = !isOpen.value; }
 
 <template>
     <div @click="toggleModal()">
-        <p class="cursor-pointer hover:text-black/50 transition-all">{{ province }} - {{ name }}</p>
+        <p class="cursor-pointer hover:text-black/50 transition-all">{{ name }}</p>
     </div>
     <TransitionRoot appear :show="isOpen" as="template">
         <Dialog as="div" @close="toggleModal()" class="relative z-10">

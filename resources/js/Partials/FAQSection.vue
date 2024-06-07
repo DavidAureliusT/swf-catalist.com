@@ -3,7 +3,7 @@ import CollapsableFAQ from '@/Components/CollapsableFAQ.vue';
 
 const QnAList = [
     {
-        question: 'Apa Fungsi SWF?',
+        question: 'Apa Fungsi Scuto Windows Film?',
         answer: 'Scuto Windows Film adalah kaca film kualitas terbaik dengan (USA Advance Technology) yang terlihat gelap di luar namun cerah di dalam. Scuto Windows Film melindungi 99% dari sinar UV dan 99.5% menolak panas matahari yang akan masuk ke dalam kabin atau ruangan. Serta memberikan perlindungan privasi dan rasa nyaman untuk Anda.',
     },
     {
@@ -11,8 +11,8 @@ const QnAList = [
         answer: 'Scuto Windows Film memiliki garansi 5 tahun. Garansi yang dapat diklaim yaitu perubahan warna (pudar) dan lem korosi (timbulnya gelembung) pada permukaan kaca film.',
     },
     {
-        question: 'Berapa lama proses instalasi SWF?',
-        answer: 'Dalam kondisi yang ideal, pemasangan Scuto Windows Film dapat dilakukan dalam waktu 1-2 jam.',
+        question: 'Berapa lama proses instalasi Scuto Windows Film?',
+        answer: 'Dalam kondisi yang ideal, pemasangan Scuto Windows Film dapat dilakukan dalam waktu 2-3 jam.',
     },
     {
         question: 'Ada tipe kaca film apa saja di Scuto Windows Film?',
