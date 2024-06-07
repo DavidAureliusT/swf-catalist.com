@@ -3,7 +3,7 @@
 </script>
 <template>
     <section :class="[
-        'h-svh relative flex items-center pb-[10vh]',
+        'h-svh relative flex items-start pt-[120px] pb-[10vh]',
         'bg-gradient-to-r from-dark/70 to-transpaent']" id="Installation">
         <div :class="[
             'px-[70px] w-full',

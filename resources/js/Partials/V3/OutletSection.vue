@@ -231,7 +231,7 @@ console.log(sumatera_outlets)
 
 <template>
     <section :class="[
-        'h-svh relative flex items-center pb-[10vh]',
+        'h-svh relative flex items-start pt-[120px] pb-[10vh]',
         'bg-gradient-to-r from-dark/70 to-transpaent']" id="Outlets">
         <div :class="[
             'px-[70px] w-full',
@@ -241,7 +241,7 @@ console.log(sumatera_outlets)
                 <h3 class="text-lg font-bold text-white uppercase">Outlets</h3>
             </div>
             <div :class="[
-                'col-span-4 row-span-2 aspect-[4/2.1] overflow-y-scroll',]">
+                'col-span-4 row-span-2 aspect-[4/2]',]">
                 <p class="text-white/70 text-xs uppercase font-bold py-2">Sumatera</p>
                 <div :class="[
                     'grid grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',

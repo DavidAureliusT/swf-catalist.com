@@ -23,7 +23,7 @@
 
 <template>
     <section :class="[
-        'h-svh relative flex items-center pb-[10vh]',
+        'h-svh relative flex items-start pt-[120px] pb-[10vh]',
         'bg-gradient-to-r from-dark/70 to-transpaent']" id="FAQ">
         <div :class="[
             'px-[70px] w-full',
@@ -33,7 +33,7 @@
                 <h3 class="text-lg font-bold text-white uppercase">FAQ</h3>
             </div>
             <div :class="[
-                'col-span-4 row-span-2 aspect-[4/2] overflow-x-auto',
+                'col-span-4 row-span-2 aspect-[4/2]',
                 ]">
                 <CollapsableFAQ v-for="(QA, index) in QnAList" :key="index"  :question="QA.question" :answer="QA.answer" />
             </div>
