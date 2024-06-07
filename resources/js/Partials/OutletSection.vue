@@ -9,7 +9,7 @@
                 'col-span-4 row-span-2 aspect-[4/2]',]">
                     <p class=" text-xs uppercase font-bold py-2">Sumatera</p>
                     <div :class="[
-                        'grid grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
+                        'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
                     ]">
                         <OutletListItem v-for="(outlet, index) in sumatera_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
                         <OutletListItem v-for="(outlet, index) in riau_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
@@ -17,7 +17,7 @@
                     <hr class="">
                     <p class=" text-xs uppercase font-bold py-2">Jawa</p>
                     <div :class="[
-                        'grid grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
+                        'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
                     ]">
                         <OutletListItem v-for="(outlet, index) in jawa_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
                         <OutletListItem v-for="(outlet, index) in jakarta_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
@@ -27,14 +27,14 @@
                     <hr class="">
                     <p class=" text-xs uppercase font-bold py-2">Kalimantan</p>
                     <div :class="[
-                        'grid grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
+                        'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
                     ]">
                         <OutletListItem v-for="(outlet, index) in kalimantan_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
                     </div>
                     <hr class="">
                     <p class=" text-xs uppercase font-bold py-2">Sulawesi</p>
                     <div :class="[
-                        'grid grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
+                        'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
                     ]">
                         <OutletListItem v-for="(outlet, index) in sulawesi_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
                     </div>
