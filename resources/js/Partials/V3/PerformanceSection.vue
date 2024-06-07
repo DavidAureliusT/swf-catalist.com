@@ -1,5 +1,6 @@
 <script setup>
     import CarReflectUVLightPreview from '@/Components/V3/CarReflectUVLightPreview.vue';
+    import { PhCamera } from "@phosphor-icons/vue";
     import { onMounted, ref } from 'vue';
 
     const SPEC_TABLE = { 
@@ -66,6 +67,7 @@
             <div :class="[
                 'relative bg-light/10',
                 'col-start-1 col-span-4 row-span-2 aspect-[5/2]']">
+                <div class="grid place-items-center h-full"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <!-- <CarReflectUVLightPreview /> -->
             </div>
         </div>

@@ -1,3 +1,6 @@
+<script setup>
+    import { PhCamera } from "@phosphor-icons/vue";
+</script>
 <template>
     <section :class="[
         'h-svh relative flex items-center pb-[10vh]',
@@ -13,7 +16,7 @@
                 'col-start-1 col-span-1 aspect-square',
                 'bg-light/20',
                 'flex flex-col']">
-                <div class="flex-1"></div>
+                <div class="flex-1 grid place-items-center"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <div class="flex-none p-[16px] bg-white/10 backdrop-blur-[25px]">
                     <p class="text-white font-bold uppercase">Building</p>
                 </div>
@@ -22,7 +25,7 @@
                 'col-start-2 col-span-3 row-span-2 aspect-[3/2]',
                 'bg-light/20',
                 'flex flex-col']">
-                <div class="flex-1"></div>
+                <div class="flex-1 grid place-items-center"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <div class="flex-none p-[16px] bg-white/10 backdrop-blur-[25px]">
                     <p class="text-white font-bold uppercase">Automotive</p>
                     <p class="text-white">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
@@ -32,7 +35,7 @@
                 'col-start-1 col-span-1 aspect-square',
                 'bg-light/20',
                 'flex flex-col']">
-                <div class="flex-1"></div>
+                <div class="flex-1 grid place-items-center"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <div class="flex-none p-[16px] bg-white/10 backdrop-blur-[25px]">
                     <p class="text-white font-bold uppercase">House</p>
                 </div>

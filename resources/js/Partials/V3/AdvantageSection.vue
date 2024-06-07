@@ -1,3 +1,7 @@
+<script setup>
+import { PhCamera } from "@phosphor-icons/vue";
+</script>
+
 <template>
     <section :class="[
         'h-svh relative flex items-center pb-[10vh]',
@@ -12,7 +16,7 @@
                 'col-span-2 row-span-2 aspect-square',
                 'bg-light/20',
                 'flex flex-col']">
-                <div class="flex-1"></div>
+                <div class="flex-1 grid place-items-center"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <div class="flex-none p-[16px] bg-white/10 backdrop-blur-[25px]">
                     <p class="text-white font-bold uppercase">Extra Protection</p>
                     <p class="text-white">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
@@ -22,7 +26,7 @@
                 'col-span-1 aspect-square',
                 'bg-light/20',
                 'flex flex-col']">
-                <div class="flex-1"></div>
+                <div class="flex-1 grid place-items-center"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <div class="flex-none p-[16px] bg-white/10 backdrop-blur-[25px]">
                     <p class="text-white font-bold uppercase">Anti-Glare</p>
                 </div>
@@ -31,7 +35,7 @@
                 'col-span-1 aspect-square',
                 'bg-light/20',
                 'flex flex-col']">
-                <div class="flex-1"></div>
+                <div class="flex-1 grid place-items-center"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <div class="flex-none p-[16px] bg-white/10 backdrop-blur-[25px]">
                     <p class="text-white font-bold uppercase">Fuel Efficiency</p>
                 </div>
@@ -40,7 +44,7 @@
                 'col-start-3 col-span-1 aspect-square',
                 'bg-light/20',
                 'flex flex-col']">
-                <div class="flex-1"></div>
+                <div class="flex-1 grid place-items-center"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <div class="flex-none p-[16px] bg-white/10 backdrop-blur-[25px]">
                     <p class="text-white font-bold uppercase">Enhanced UV Block</p>
                 </div>
@@ -50,7 +54,7 @@
                 'col-span-1 aspect-square',
                 'bg-light/20',
                 'flex flex-col']">
-                <div class="flex-1"></div>
+                <div class="flex-1 grid place-items-center"><PhCamera size="52" color="white" class="opacity-20" /></div>
                 <div class="flex-none p-[16px] bg-white/10 backdrop-blur-[25px]">
                     <p class="text-white font-bold uppercase">Heat Reduction</p>
                 </div>
