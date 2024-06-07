@@ -1,6 +1,6 @@
 <template>
     <section class="h-svh relative" id="Home">
-        <video :src="`/videos/${MEDIUM[_mediumId]}-video.mp4`" 
+        <video src="@/../videos/scuto-hero-video.mp4" 
             class="h-full w-full object-cover absolute inset-0 -z-10 transition-all "
             style="filter: brightness(.40) grayscale(100%);" 
             autoplay muted loop></video>
