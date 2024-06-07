@@ -4,13 +4,9 @@ const photos = [
     'images/wf-services/3.jpg',
     'images/wf-services/2.jpg',
     'images/wf-services/4.jpg',
-    'images/wf-services/8.jpg',
     'images/wf-services/9.jpg',
     'images/wf-services/11.jpg',
-    'images/wf-services/12.jpg',
-    'images/wf-services/13.jpg',
     'images/wf-services/14.jpg',
-    'images/wf-services/15.jpg',
 ]
 </script>
 <template>
