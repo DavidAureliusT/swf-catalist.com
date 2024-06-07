@@ -15,7 +15,7 @@ function toggleModal() { isOpen.value = !isOpen.value; }
 
 <template>
     <div @click="toggleModal()">
-        <p class="cursor-pointer text-white hover:text-white/50 transition-all">{{ province }} - {{ name }}</p>
+        <p class="cursor-pointer text-white hover:text-white/50 transition-all">{{ name }}</p>
     </div>
     <TransitionRoot appear :show="isOpen" as="template">
         <Dialog as="div" @close="toggleModal()" class="relative z-10">
@@ -41,7 +41,7 @@ function toggleModal() { isOpen.value = !isOpen.value; }
                         leave-from="opacity-100 scale-100"
                         leave-to="opacity-0 scale-95"
                     >
-                        <DialogPanel class="w-full max-w-md transform overflow-hidden bg-white text-left align-middle shadow-xl transition-all p-4" >
+                        <DialogPanel class="w-full max-w-md transform overflow-hidden bg-white rounded-[5px] text-left align-middle shadow-xl transition-all p-4" >
                             <p class="font-bold pb-1">Address</p>
                             <p>{{ address }}</p>
                         </DialogPanel>
