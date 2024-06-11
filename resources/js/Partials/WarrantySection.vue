@@ -2,8 +2,8 @@
     <section id="WarrantySection" class="h-svh md:h-[50svh]">
         <div class="grid place-items-center h-full">
             <div class="relative container lg:px-28">
-                <h2 class="font-display text-black md:text-center leading-none text-[5rem]">5 Years Warranty</h2>
-                <p class="text-xl text-body md:text-center leading-relaxed">E-WARRANTY officially issued by PT. SCUTO INDONESIA is valid for 5 years.</p>
+                <h1 class="font-display text-black md:text-center leading-none">5 Years Warranty</h1>
+                <p class="text-body md:text-center leading-relaxed">E-WARRANTY officially issued by PT. SCUTO INDONESIA is valid for 5 years.</p>
                 <div class="max-w-xl mx-auto mt-8">
                     <div class="hidden md:flex place-items-center gap-2">
                         <div class="flex-none w-96">

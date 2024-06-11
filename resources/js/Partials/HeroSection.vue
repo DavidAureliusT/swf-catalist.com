@@ -9,8 +9,8 @@
         
         <div class="container flex flex-col h-full">
             <div class="h-full flex items-end">
-                <div class="flex-1 lg:flex-none lg:w-[40vw]">
-                    <h1 class="text-white font-display leading-none text-[5rem] md:text-[11rem]">High Class Safety Protection</h1>
+                <div class="flex-1 lg:flex-none lg:w-[50vw]">
+                    <h1 class="text-white font-display leading-none">High Class Safety Protection</h1>
                     <div class="mt-4">
                         <a href="#SpecificationSection" class="primary_button">Look Inside</a>
                     </div>

@@ -43,7 +43,7 @@ function toggleModal() { isOpen.value = !isOpen.value; }
                         leave-from="opacity-100 scale-100"
                         leave-to="opacity-0 scale-95"
                     >
-                        <DialogPanel class="w-full max-w-md md:max-w-5xl transform overflow-hidden rounded-2xl bg-white text-left align-middle shadow-xl transition-all" >
+                        <DialogPanel class="w-full max-w-md md:max-w-5xl transform overflow-hidden bg-white text-left align-middle shadow-xl transition-all" >
                             <img :src="image_url" alt="">
                         </DialogPanel>
                     </TransitionChild>

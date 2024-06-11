@@ -11,6 +11,16 @@ export default {
     ],
 
     theme: {
+        fontSize: {
+            xs: '12px',
+            sm: '16px',
+            base: ['16px', '24px'],
+            'lg': '36px',
+            'xl': '4vw',
+            'xl-mobile': '4vh',
+            '2xl': '10vw',
+            '2xl-mobile': '10vh'
+        },
         extend: {
             fontFamily: {
                 'sans': ['"Montserrat"', '"Bebas Neue"', ...defaultTheme.fontFamily.sans],

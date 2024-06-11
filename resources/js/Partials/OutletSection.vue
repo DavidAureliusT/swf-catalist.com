@@ -2,8 +2,8 @@
 <section id="OutletSection" class="">
     <div class="grid place-items-center h-full">
         <div class="relative container pt-28 pb-32">
-            <h2 class="font-display text-black md:text-center leading-none text-[5rem]">Outlet</h2>
-            <p class="text-xl text-body md:text-center leading-relaxed">Scuto Windows Film's Available at:</p>
+            <h1 class="font-display text-black md:text-center leading-none ">Outlet</h1>
+            <p class="text-body md:text-center leading-relaxed">Scuto Windows Film's Available at:</p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-8">
                 <div :class="[
                 'col-span-4 row-span-2 aspect-[4/2]',]">

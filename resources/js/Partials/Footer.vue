@@ -1,3 +1,6 @@
+<script setup>
+    import { PhWhatsappLogo, PhEnvelope, PhInstagramLogo, PhFacebookLogo } from "@phosphor-icons/vue";
+</script>
 <template>
     <footer class="bg-black">
         <div class="relative container pt-14 pb-20 ">
@@ -16,27 +19,27 @@
                     </div>
                     <div class="col-span-1 text-center md:text-left">
                         <p class="font-bold uppercase text-white">Head Office</p>
-                        <p class="text-white uppercase">Green Sedayu Bizpark DM16 No 50 Jl. Daan Mogot No.KM 18, Kalideres, Jakarta Barat, DKI Jakarta 11840</p>
+                        <p class="text-white text-xs leading-tight">Green Sedayu Bizpark DM16 No 50 Jl. Daan Mogot No.KM 18, Kalideres, Jakarta Barat, DKI Jakarta 11840</p>
                     </div>
                     <div class="col-span-1 text-center md:text-left">
                         <p class="font-bold uppercase text-white">Opening Hour</p>
-                        <p class="text-white uppercase">Mon – Sun : 9 am – 7 pm</p>
+                        <p class="text-white text-xs leading-tight">Mon – Sun : 9 am – 7 pm</p>
                     </div>
                     <div class="col-span-1 text-center md:text-left">
                         <p class="font-bold uppercase text-white">Hubungi Kami</p>
                         <div class="flex flex-wrap items-center justify-around md:justify-start w-full pt-1">
                             <a href="https://wa.me/6282298986916?text=Hi%20Scuto%20Windows%20Film,%20Saya%20Ingin%20Bertanya%20Seputar%20Produk" 
-                            target="_blank" class="flex-none w-10 grid place-items-center md:place-items-start">
-                                <img src="../../images/whatsapp-white.svg"></img>
+                            target="_blank" class="flex-1 grid place-items-center md:place-items-start">
+                                <PhWhatsappLogo class="text-white" size="20" />
                             </a>
-                            <div class="flex-none w-10 grid place-items-center md:place-items-start">
-                                <img src="../../images/mail-white.svg"></img>
+                            <div class="flex-1 grid place-items-center md:place-items-start">
+                                <PhEnvelope class="text-white" size="20" />
                             </div>
-                            <div class="flex-none w-10 grid place-items-center md:place-items-start">
-                                <img src="../../images/instagram-white.svg"></img>
+                            <div class="flex-1 grid place-items-center md:place-items-start">
+                                <PhInstagramLogo class="text-white" size="20" />
                             </div>
-                            <div class="flex-none w-10 grid place-items-center md:place-items-start">
-                                <img src="../../images/facebook-white.svg"></img>
+                            <div class="flex-1 grid place-items-center md:place-items-start">
+                                <PhFacebookLogo class="text-white" size="20" />
                             </div>
                         </div>
                     </div>

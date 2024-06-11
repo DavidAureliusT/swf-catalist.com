@@ -12,8 +12,8 @@ const photos = [
 <template>
     <section id="GalerySection" class="lg:h-svh">
         <div class="relative container pt-28 pb-32 overflow-hidden">
-            <h2 class="font-display text-black md:text-center leading-none text-[5rem]">Galery</h2>
-            <div class="grid grid-cols-3 lg:grid-cols-3 gap-3 mt-8">
+            <h1 class="font-display text-black md:text-center leading-none ">Galery</h1>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
                 <InstagramPhoto v-for="(photo, index) in photos" :key="index" :image_url="photo" />
             </div>
         </div>

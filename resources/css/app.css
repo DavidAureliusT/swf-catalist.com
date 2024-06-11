@@ -13,16 +13,20 @@
 }
 
 @layer components {
+  h1 { @apply text-2xl-mobile md:text-2xl }
+  h2 { @apply text-2xl-mobile md:text-xl }
+  p { @apply text-base }
+  
   .container {
-    @apply mx-auto max-w-[22rem] md:max-w-3xl lg:max-w-7xl
+    @apply mx-auto max-w-[22rem] md:max-w-[80vw] 
   }
 
   .primary_button {
-    @apply text-white text-sm font-bold tracking-wider uppercase rounded-sm border border-white hover:bg-white hover:text-black transition-all px-7 py-3
+    @apply text-white text-xs md:text-[1vw] font-bold tracking-wider uppercase rounded-sm border border-white hover:bg-white hover:text-black transition-all px-7 py-3
   }
 
   .secondary_button {
-    @apply hover:bg-white hover:text-black transition-all text-white text-center text-xs md:text-sm w-full md:w-fit font-bold py-1 md:py-2 px-1 md:px-4 border border-white rounded-md uppercase tracking-wide
+    @apply hover:bg-white hover:text-black transition-all text-white text-center text-xs md:text-[1vw] w-full md:w-fit font-bold py-1 md:py-2 px-1 md:px-4 border border-white rounded-md uppercase tracking-wide
   }
 }
 
