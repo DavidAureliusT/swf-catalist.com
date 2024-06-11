@@ -26,7 +26,7 @@ const QnAList = [
 <section id="WarrantySection" class="">
     <div class="grid place-items-center h-full">
         <div class="relative container pt-28 pb-32">
-            <h2 class="font-display text-black md:text-center leading-none ">FAQ</h2>
+            <h1 class="font-display text-black md:text-center leading-none ">FAQ</h1>
             <p class=" text-body md:text-center leading-relaxed">Frequently Asked Question</p>
             <CollapsableFAQ v-for="(QA, index) in QnAList" :key="index"  :question="QA.question" :answer="QA.answer" />
         </div>
