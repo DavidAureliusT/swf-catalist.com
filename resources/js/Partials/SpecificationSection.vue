@@ -92,8 +92,8 @@ function scrollFunction() {
 
         <div class="h-full">
             <div class="absolute bottom-10 inset-x-0 grid place-items-center md:place-items-start container">
-                <button @click="_isShowComparation = !_isShowComparation" class="primary_button border-black text-black hover:bg-gray-200 flex gap-4" :class="{ 'bg-gray-50 text-black shadow-inner': _isShowComparation }">
-                    <PhSquareSplitHorizontal class="text-base aspect-square" weight="fill" />
+                <button @click="_isShowComparation = !_isShowComparation" class="primary_button border-black text-black hover:bg-gray-200 flex items-center gap-4" :class="{ 'bg-gray-50 text-black shadow-inner': _isShowComparation }">
+                    <PhSquareSplitHorizontal class="text-base" weight="fill" />
                     Comparation
                 </button>
             </div>
