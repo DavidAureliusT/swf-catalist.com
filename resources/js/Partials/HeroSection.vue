@@ -1,5 +1,5 @@
 <template>
-    <section class="bg-[#1E1E1E]/30 relative h-svh" id="HeroSection">
+    <section class="bg-[#1E1E1E]/30 relative h-svh" id="Hero">
         <TopBar />
         <video 
             :src="`/videos/${MEDIUM[_mediumId]}-video.mp4`" 
@@ -12,7 +12,7 @@
                 <div class="flex-1 lg:flex-none lg:w-[50vw]">
                     <h1 class="text-white font-display leading-none">High Class Safety Protection</h1>
                     <div class="mt-4">
-                        <a href="#SpecificationSection" class="primary_button">Look Inside</a>
+                        <a href="#Specification" class="primary_button">Look Inside</a>
                     </div>
                 </div>
             </div>

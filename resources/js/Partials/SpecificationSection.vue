@@ -35,7 +35,7 @@ function scrollFunction() {
 </script>
 
 <template>
-    <section id="SpecificationSection" class="h-svh relative">
+    <section id="Specification" class="h-svh relative">
 
         <div id="PreviewMode" class="absolute inset-0 transition-all" :class="{ 'opacity-0': _isShowComparation }">
             <div id="selectType" class="relative container py-4">

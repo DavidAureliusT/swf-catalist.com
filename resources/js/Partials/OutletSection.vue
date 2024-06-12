@@ -1,5 +1,5 @@
 <template>
-<section id="OutletSection" class="">
+<section id="Outlet" class="">
     <div class="grid place-items-center h-full">
         <div class="relative container pt-28 pb-32">
             <h1 class="font-display text-black md:text-center leading-none ">Outlet</h1>

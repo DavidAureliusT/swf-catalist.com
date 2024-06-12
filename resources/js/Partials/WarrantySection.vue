@@ -1,5 +1,5 @@
 <template>
-    <section id="WarrantySection" class="h-svh md:h-[50svh]">
+    <section id="Warranty" class="h-svh md:h-[50svh]">
         <div class="grid place-items-center h-full">
             <div class="relative container lg:px-28">
                 <h1 class="font-display text-black md:text-center leading-none">5 Years Warranty</h1>
