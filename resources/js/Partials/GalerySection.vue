@@ -10,10 +10,10 @@ const photos = [
 ]
 </script>
 <template>
-    <section id="GalerySection" class="lg:h-svh">
+    <section id="GalerySection" >
         <div class="relative container pt-28 pb-32 overflow-hidden">
             <h1 class="font-display text-black md:text-center leading-none ">Galery</h1>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 mt-8">
                 <InstagramPhoto v-for="(photo, index) in photos" :key="index" :image_url="photo" />
             </div>
         </div>
