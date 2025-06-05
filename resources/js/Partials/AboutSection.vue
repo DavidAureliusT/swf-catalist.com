@@ -1,8 +1,13 @@
 <template>
-    <section id="AboutSWF">
-        <div class="grid place-items-center h-full">
-            <div class="relative container py-[5vw]">
-                <p class="text-body text-center leading-relaxed">Scuto Windows Film was developed and special designed for tropical country like Indonesia in 2019. Our products protect UV & Heat of rays more effective compare to other brand. Scuto Windows Film are based on high class safety protection (USA Advance Technology) which looks dark outside but bright from inside.</p>
+    <section id="ComparationTitleSection" class="bg-white-100 py-16 md:py-20 lg:py-24">
+        <div class="mx-auto px-4 sm:px-6 lg:px-8 container">
+            <div class="text-center">
+                <h1 class="mb-2 sm:mb-3 font-display font-bold text-black text-5xl sm:text-6xl md:text-7xl lg:text-8xl uppercase tracking-tight" style="letter-spacing: -0.025em;">
+                    COMPARATION
+                </h1>
+                <p class="text-gray-500 text-base sm:text-lg md:text-xl">
+                    Perbandingan Produk Savvy Black dan Signature Black
+                </p>
             </div>
         </div>
     </section>
