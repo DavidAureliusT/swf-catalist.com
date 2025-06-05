@@ -45,7 +45,7 @@ function handleInput() {
     <section id="WarrantySection" class="bg-white py-16 md:py-24 lg:py-32 text-black">
         <div class="mx-auto px-4 sm:px-6 lg:px-8 container">
             <div class="mx-auto max-w-lg text-center">
-                <h2 class="mb-3 sm:mb-4 font-display font-bold lg:text-12xl text-5xl sm:text-6xl md:text-7xl uppercase tracking-tighter" style="letter-spacing: -0.02em;">
+                <h2 class="font-display text-[5rem] text-black md:text-center leading-none" style="letter-spacing: -0.02em;">
                     5 Years Warranty
                 </h2>
                 <p class="mb-8 md:mb-10 text-gray-500 text-xs sm:text-sm leading-relaxed">

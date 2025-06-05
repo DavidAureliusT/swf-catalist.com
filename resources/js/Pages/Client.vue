@@ -19,8 +19,6 @@ import Footer from "@/Partials/Footer.vue";
     <TentangKamiSection />
     <KenapaKamiSection />
     <ProdukUnggulanSection />
-    <!-- <AboutSection />
-    <SpecificationSection /> -->
     <LayananLainSection />
     <JenisLayananSection />
     <WarrantySection />

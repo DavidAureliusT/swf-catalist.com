@@ -2,13 +2,13 @@
     <section id="KenapaKamiSection" class="bg-white py-12 md:py-20 lg:py-24">
         <div class="mx-auto px-4 sm:px-6 lg:px-8 container">
             <div class="mb-10 md:mb-16 text-center">
-                <h2 class="mb-2 font-display font-bold text-black text-5xl sm:text-6xl md:text-7xl lg:text-8xl uppercase">
+                <h2 class="font-display text-[5rem] md:text-[17vh] leading-none">
                     Kenapa Harus Kami?
                 </h2>
                 <div class="bg-blue-500 mx-auto w-20 sm:w-24 md:w-32 h-1 sm:h-1.5"></div>
             </div>
 
-            <p class="mx-auto mb-12 md:mb-20 max-w-3xl text-gray-700 text-sm sm:text-base lg:text-lg text-center leading-relaxed">
+            <p class="mx-auto mb-12 md:mb-20 max-w-3xl text-gray-700 text-sm sm:text-base text-center leading-relaxed">
                 Scuto Window Film was developed and special designed for tropical country like Indonesia in 2019. Our products protect UV & Heat of rays more effective compare to other brand. Scuto Window Film are based on high class safety protection (USA Advance Technology) which looks dark outside but bright from inside.
             </p>
 
