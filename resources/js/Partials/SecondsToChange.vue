@@ -8,7 +8,7 @@
     class="
     grid place-items-center text-center h-svh" 
     >
-    <img src="./assets/images/scuto-windows-film.svg" alt="">
+    <img src="./assets/images/LogoSWFNew-Blue.png" alt="">
         <div class="font-display text-black">
             <p class="text-7xl">{{ tick }}/{{ TIME_INTERVAL }}</p> 
             <p class="text-4xl">{{ MEDIUM[_mediumId] }}</p> 

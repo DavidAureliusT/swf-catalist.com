@@ -7,7 +7,7 @@
       <div id="leading" class="flex-initial">
         <div class="flex items-center">
           <a href="#" class="z-20 pr-10" >
-            <img id="companyLogo" src="../../images/scuto-windows-film.svg" class="hover:opacity-80 transition-all h-14"></img>
+            <img id="companyLogo" src="../../images/LogoSWFNew-Blue.png" class="hover:opacity-80 transition-all h-14"></img>
           </a>
           <div class="hidden lg:contents">
             <a href="https://wa.me/6282298986916?text=Hi%20Scuto%20Windows%20Film,%20Saya%20Ingin%20Bertanya%20Untuk%20Pemasangan%20Pada%20Mobil" 
