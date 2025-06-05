@@ -1,48 +1,48 @@
 <template>
-<section id="Outlet" class="">
-    <div class="grid place-items-center h-full">
-        <div class="relative container pt-28 pb-32">
-            <h1 class="font-display text-black md:text-center leading-none ">Outlet</h1>
-            <p class="text-body md:text-center leading-relaxed">Scuto Windows Film's Available at:</p>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-8">
-                <div :class="[
-                'col-span-4 row-span-2 aspect-[4/2]',]">
-                    <p class=" text-xs uppercase font-bold py-2">Sumatera</p>
+    <section id="Outlet" class="">
+        <div class="place-items-center grid h-full">
+            <div class="relative pt-28 pb-32 container">
+                <h1 class="font-display text-black md:text-center leading-none">Outlet</h1>
+                <p class="text-body md:text-center leading-relaxed">Scuto Window Film's Available at:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-8">
                     <div :class="[
-                        'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
-                    ]">
-                        <OutletListItem v-for="(outlet, index) in sumatera_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
-                        <OutletListItem v-for="(outlet, index) in riau_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
-                    </div>
-                    <hr class="">
-                    <p class=" text-xs uppercase font-bold py-2">Jawa</p>
-                    <div :class="[
-                        'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
-                    ]">
-                        <OutletListItem v-for="(outlet, index) in jawa_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
-                        <OutletListItem v-for="(outlet, index) in jakarta_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
-                        <OutletListItem v-for="(outlet, index) in yogyakarta_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
-                        <OutletListItem v-for="(outlet, index) in banten_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
-                    </div>
-                    <hr class="">
-                    <p class=" text-xs uppercase font-bold py-2">Kalimantan</p>
-                    <div :class="[
-                        'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
-                    ]">
-                        <OutletListItem v-for="(outlet, index) in kalimantan_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
-                    </div>
-                    <hr class="">
-                    <p class=" text-xs uppercase font-bold py-2">Sulawesi</p>
-                    <div :class="[
-                        'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
-                    ]">
-                        <OutletListItem v-for="(outlet, index) in sulawesi_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                        'col-span-4 row-span-2 aspect-[4/2]',]">
+                        <p class="py-2 font-bold text-xs uppercase">Sumatera</p>
+                        <div :class="[
+                            'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
+                        ]">
+                            <OutletListItem v-for="(outlet, index) in sumatera_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                            <OutletListItem v-for="(outlet, index) in riau_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                        </div>
+                        <hr class="">
+                        <p class="py-2 font-bold text-xs uppercase">Jawa</p>
+                        <div :class="[
+                            'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
+                        ]">
+                            <OutletListItem v-for="(outlet, index) in jawa_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                            <OutletListItem v-for="(outlet, index) in jakarta_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                            <OutletListItem v-for="(outlet, index) in yogyakarta_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                            <OutletListItem v-for="(outlet, index) in banten_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                        </div>
+                        <hr class="">
+                        <p class="py-2 font-bold text-xs uppercase">Kalimantan</p>
+                        <div :class="[
+                            'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
+                        ]">
+                            <OutletListItem v-for="(outlet, index) in kalimantan_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                        </div>
+                        <hr class="">
+                        <p class="py-2 font-bold text-xs uppercase">Sulawesi</p>
+                        <div :class="[
+                            'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[25px] gap-y-[8px] mb-[18px]',
+                        ]">
+                            <OutletListItem v-for="(outlet, index) in sulawesi_outlets" :key="index" :name="outlet.name" :address="outlet.address" :province="outlet.province" />
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 </template>
 
 <script setup>
@@ -238,7 +238,7 @@ const outlets = [
         name: "BINJAI",
         address: "Jalan Ksatria Nomor 1 lingkungan 3, Kelurahan ksatria, Kec Binjai Kota, Kota Binjai - Sumatera Utara 20714",
         province: "SUMATERA UTARA"
-    },{
+    }, {
         name: "CIPAYUNG",
         address: "Jl. Cipayung Raya No.6 Blok T, RW.1, Cipayung, Kec. Cipayung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13840",
         province: "DKI JAKARTA"
