@@ -38,7 +38,7 @@
 
                             <div class="order-2 sm:order-2 md:order-1 md:pr-4 text-left">
 
-                                <h3 class="mb-3 font-display font-bold text-lg uppercase">
+                                <h3 class="mb-3 font-display font-bold text-lg uppercase leading-none">
                                     Lebih Sejuk, Lebih Eksklusif.
                                 </h3>
                                 <p class="mb-6 sm:mb-8 text-gray-200 text-sm sm:text-base leading-relaxed">
@@ -102,8 +102,7 @@
                             </div>
 
                             <div class="order-2 md:order-2 md:pl-4 text-left">
-
-                                <h3 class="mb-3 sm:mb-4 font-bold text-lg leading-tight">
+                                <h3 class="mb-3 font-display font-bold text-lg uppercase leading-none">
                                     Jernih dan Nyaman, Perlindungan Maksimal.
                                 </h3>
                                 <p class="mb-6 sm:mb-8 text-gray-200 text-sm sm:text-base leading-relaxed">

@@ -38,7 +38,7 @@ function scrollFunction() {
     <section id="Specification">
         <div class="mt-6 mb-10 px-6 text-center">
             <h2 class="font-display text-[5rem] md:text-[17vh] leading-none">
-                PRODUK
+                Comparation
             </h2>
             <p class="text-[1.4em]">Perbandingan Produk Savvy Black dan Signature Black</p>
         </div>

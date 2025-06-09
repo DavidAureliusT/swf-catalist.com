@@ -48,6 +48,7 @@ function handleInput() {
                 <h2 class="font-display text-[5rem] text-black md:text-center leading-none" style="letter-spacing: -0.02em;">
                     5 Years Warranty
                 </h2>
+
                 <p class="mb-8 md:mb-10 text-gray-500 text-xs sm:text-sm leading-relaxed">
                     E-WARRANTY officially issued by PT. SCUTO INDONESIA is valid for 5 years.
                 </p>
