@@ -19,7 +19,7 @@ import { PhWhatsappLogo, PhEnvelope, PhInstagramLogo, PhFacebookLogo } from "@ph
                     </div>
                     <div class="col-span-1 md:text-left text-center">
                         <p class="font-bold text-white uppercase">Head Office</p>
-                        <p class="text-white text-xs leading-tight">Green Sedayu Bizpark DM16 No 50 Jl. Daan Mogot No.KM 18, Kalideres, Jakarta Barat, DKI Jakarta 11840</p>
+                        <p class="text-white text-xs leading-tight">Jl. Taman Surya 3 Blok F1 No.63, Pegadungan, Kec. Kalideres, Kota Jakarta Barat, DKI Jakarta 11830</p>
                     </div>
                     <div class="col-span-1 md:text-left text-center">
                         <p class="font-bold text-white uppercase">Opening Hour</p>
